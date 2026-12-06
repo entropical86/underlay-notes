@@ -1,0 +1,19 @@
+# Python and build output
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+installer/Output/
+
+# The app's sign-in key files: bundled into the exe by build.bat, never uploaded
+client_google.json
+client_microsoft.txt
+client_*.json
+
+# Certificates and personal data
+*.pfx
+*.p12
+*.cer
+notes.dat
+*.log
