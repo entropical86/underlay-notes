@@ -1,0 +1,14 @@
+# Runtime dependencies. Versions are pinned on purpose.
+PySide6==6.12.0
+# Talks to classic Outlook on this PC for the calendar sync (Windows only, no network).
+pywin32==312; sys_platform == "win32"
+# Reading calendar links (.ics: Proton and others). Pure Python.
+icalendar==7.3.2
+recurring-ical-events==3.8.2
+x-wr-timezone==2.0.1
+python-dateutil==2.9.0.post0
+six==1.17.0
+click==8.5.0
+# Time zone data: Windows has none that Python can read.
+tzdata==2026.6
+typing-extensions==4.15.0; python_version < "3.13"

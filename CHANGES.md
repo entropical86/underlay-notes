@@ -1,0 +1,24 @@
+# What's new
+
+## 2.1.0
+
+- **The daily Bible story is back** (it was in Keep Engine 1.9 but missing from 2.0.0). If it was
+  on, it carries on with the same note. A new story always starts at the top of the note.
+- **Outlook.com and Microsoft 365** calendar sync, two-way. Also covers the new Outlook app.
+- **Proton Calendar and other calendar links**, view only: paste the secret link and appointments
+  come in as notes.
+- **French and German**, next to English and Dutch.
+- **Colour and reminder buttons** at the top of each note (on hover), with a quick colour grid.
+- **First-start setup** on a new PC: language, calendar, Start with Windows, example notes.
+  Tray > **Getting started…** shows the tips again.
+- **Installer** (Inno Setup) and **automatic updates** from GitHub releases, checked against a
+  checksum and, once the app is signed, the Windows signature.
+- Code signing in `build.bat` once a certificate is set up.
+- The About window now says exactly when the app goes online.
+
+## 2.0.0
+
+- Keep Engine is now **Underlay Notes**: one app instead of three exes. Notes and settings move
+  over by themselves on the first start.
+- Long notes reopen where you left them; at the end, they stay at the end when text is added.
+  Hover for jump buttons to the top or the end.
