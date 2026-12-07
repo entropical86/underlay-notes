@@ -1,5 +1,9 @@
 # Underlay Notes
 
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/%E2%98%95_Buy_me_a_coffee-Ko--fi-FFDD00?style=for-the-badge&logo=ko-fi&logoColor=black)](https://ko-fi.com/entropical86)
+
+**Website:** https://entropical86.github.io/underlay-notes/
+
 (Formerly Keep Engine.) Sticky notes that live on your desktop like the old Windows 7 gadgets. They sit on the
 bottom layer (behind every app, above the wallpaper) and work together with Wallpaper Engine.
 Notes can have reminders with a popup and a sound, and can sync with one calendar: classic
@@ -8,7 +12,7 @@ links (view only). Old Google Keep notes come in through a one-time Takeout impo
 English, Dutch, French and German. Notes stay on the PC, encrypted; the app only goes online for
 the calendar you connect and for update checks.
 
-Website: `website/` (landing page, privacy policy, terms), meant for GitHub Pages.
+Website: `docs/` (landing page, privacy policy, terms), published with GitHub Pages.
 
 ## Build the exe (once)
 
@@ -374,8 +378,7 @@ The release text is shown in the update window.
 
 ### Website
 
-`website/` is a static site. Make the GitHub repository `entropical86/underlay-notes`, put the
-contents of `website/` in a `docs` folder, and in the repository settings choose Pages >
+`docs/` is a static site. In the repository settings choose Pages >
 Deploy from a branch > main > /docs. It appears at https://entropical86.github.io/underlay-notes/.
 
 ## Security summary
