@@ -98,6 +98,14 @@ set ISCC=
 if exist "%LOCALAPPDATA%\Programs\Inno Setup 6\ISCC.exe" set "ISCC=%LOCALAPPDATA%\Programs\Inno Setup 6\ISCC.exe"
 if exist "%ProgramFiles(x86)%\Inno Setup 6\ISCC.exe" set "ISCC=%ProgramFiles(x86)%\Inno Setup 6\ISCC.exe"
 if exist "%ProgramFiles%\Inno Setup 6\ISCC.exe" set "ISCC=%ProgramFiles%\Inno Setup 6\ISCC.exe"
+REM Inno Setup 7 (the version jrsoftware.org recommends now) works too
+for %%D in ("%LOCALAPPDATA%\Programs" "%ProgramFiles(x86)%" "%ProgramFiles%") do (
+  for %%N in ("Inno Setup 7" "Inno Setup 7 (x64)" "Inno Setup 7 (x86)") do (
+    if not defined ISCC if exist "%%~D\%%~N\ISCC.exe" set "ISCC=%%~D\%%~N\ISCC.exe"
+  )
+)
+if not defined ISCC for /f "delims=" %%i in ('where ISCC.exe 2^>nul') do if not defined ISCC set "ISCC=%%i"
+if not defined ISCC for /d %%D in ("%LOCALAPPDATA%\Programs\Inno Setup*" "%ProgramFiles%\Inno Setup*" "%ProgramFiles(x86)%\Inno Setup*") do if not defined ISCC if exist "%%~D\ISCC.exe" set "ISCC=%%~D\ISCC.exe"
 if not defined ISCC goto noinstaller
 echo Building the installer ...
 if defined SIGNTOOL goto iscc_signed
@@ -118,7 +126,8 @@ goto done
 :noinstaller
 echo.
 echo Done: %~dp0dist\UnderlayNotes.exe
-echo (Install Inno Setup 6 from jrsoftware.org to get an installer as well.)
+echo NO INSTALLER was made: Inno Setup was not found.
+echo Install Inno Setup 6 or 7 from jrsoftware.org/isdl.php and run this again.
 :done
 echo The first start moves Keep Engine's notes and settings over by itself.
 pause
