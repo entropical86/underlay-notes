@@ -340,14 +340,17 @@ Without a signature Windows SmartScreen and Smart App Control warn or block the 
 a code signing certificate (from a certificate authority; it comes on a hardware key or as cloud
 signing that shows up in Windows' certificate store):
 
-1. Install the Windows SDK's **Signing Tools for Desktop Apps** (for `signtool.exe`).
+1. Optional: install the Windows SDK's **Signing Tools for Desktop Apps** (for `signtool.exe`).
+   Without it, `build.bat` uses `sign.ps1`, which signs with Windows PowerShell's built-in signer.
 2. Find the certificate's thumbprint (certmgr.msc > Personal > Certificates > the certificate >
    Details > Thumbprint).
 3. Put it in `signing-thumbprint.txt` next to `build.bat` (or the environment variable
    `UNDERLAY_SIGN_THUMBPRINT`). `UNDERLAY_SIGN_TIMESTAMP` changes the timestamp server
    (default DigiCert's).
 
-`build.bat` then signs the exe, the installer and the uninstaller. Once copies are signed, the
+`build.bat` then signs the exe, the installer and the uninstaller. If only the installer step
+fails (antivirus can briefly lock the new setup file), run `make-installer.bat`: it rebuilds just
+the installer from the signed exe and retries. Once copies are signed, the
 updater only runs an update that carries a valid Windows signature as well.
 
 ### Installer
@@ -466,5 +469,5 @@ tests/             pytest tests (import, storage, themes, reminders, Outlook syn
                    fake GitHub, setup, translations, simulated window layering and glass,
                    note positions, scroll memory, moving over from Keep Engine, Quit)
 installer/         UnderlayNotes.iss, the Inno Setup script
-website/           the product website (GitHub Pages)
+docs/              the product website (GitHub Pages)
 ```

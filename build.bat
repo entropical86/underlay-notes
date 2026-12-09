@@ -80,15 +80,17 @@ set SIGNTOOL=
 if "%THUMB%"=="" goto nosign
 for /f "delims=" %%i in ('where signtool 2^>nul') do if not defined SIGNTOOL set "SIGNTOOL=%%i"
 if not defined SIGNTOOL call :find_signtool
-if not defined SIGNTOOL goto nosigntool
+if not defined SIGNTOOL goto pssign
 echo Signing the exe ...
 "%SIGNTOOL%" sign /sha1 %THUMB% /fd sha256 /tr %TSURL% /td sha256 /d "Underlay Notes" dist\UnderlayNotes.exe || goto fail
 goto signed
-:nosigntool
-echo.
-echo A certificate thumbprint is set, but signtool.exe wasn't found. Install the Windows SDK
-echo (only "Windows SDK Signing Tools for Desktop Apps" is needed) and run this again.
-goto fail
+:pssign
+REM No Windows SDK: sign.ps1 uses the signer built into Windows PowerShell instead.
+echo signtool.exe not found, so Windows' built-in PowerShell signing is used (that is fine).
+set PSSIGN=1
+echo Signing the exe ...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0sign.ps1" -Thumbprint %THUMB% -Timestamp %TSURL% "%~dp0dist\UnderlayNotes.exe" || goto fail
+goto signed
 :nosign
 echo Note: not signed (no certificate set up). Windows will warn people who download it.
 :signed
@@ -109,7 +111,11 @@ if not defined ISCC for /d %%D in ("%LOCALAPPDATA%\Programs\Inno Setup*" "%Progr
 if not defined ISCC goto noinstaller
 echo Building the installer ...
 if defined SIGNTOOL goto iscc_signed
+if defined PSSIGN goto iscc_pssigned
 "%ISCC%" /Q /DMyAppVersion=%APPVER% installer\UnderlayNotes.iss || goto fail
+goto installer_built
+:iscc_pssigned
+"%ISCC%" /Q /DMyAppVersion=%APPVER% /DSIGN "/Ssigntool=powershell.exe -NoProfile -ExecutionPolicy Bypass -File $q%~dp0sign.ps1$q -Thumbprint %THUMB% -Timestamp %TSURL% $f" installer\UnderlayNotes.iss || goto fail
 goto installer_built
 :iscc_signed
 "%ISCC%" /Q /DMyAppVersion=%APPVER% /DSIGN "/Ssigntool=$q%SIGNTOOL%$q sign /sha1 %THUMB% /fd sha256 /tr %TSURL% /td sha256 /d $qUnderlay Notes$q $f" installer\UnderlayNotes.iss || goto fail

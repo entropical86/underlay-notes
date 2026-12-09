@@ -1,5 +1,10 @@
 # What's new
 
+## 2.1.1
+
+- **Signed** with a code signing certificate (publisher: Nicky Van Oostveldt), so Windows shows
+  who made the app. The installer, the app and the uninstaller are all signed.
+
 ## 2.1.0
 
 - **The daily Bible story is back** (it was in Keep Engine 1.9 but missing from 2.0.0). If it was
