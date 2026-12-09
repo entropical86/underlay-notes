@@ -7,4 +7,4 @@ never shown to users and renaming it would only add risk.)
 APP_NAME = "Underlay Notes"
 APP_ID = "UnderlayNotes"          # data folders, 'Start with Windows' entry
 OLD_APP_ID = "KeepEngine"         # where Keep Engine 1.x kept its files; moved over on first start
-__version__ = "2.1.0"
+__version__ = "2.1.1"

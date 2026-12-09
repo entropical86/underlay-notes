@@ -16,6 +16,7 @@ and Microsoft sign-in says it isn't set up in this copy.
 from __future__ import annotations
 
 import logging
+import os
 import re
 import sys
 from functools import lru_cache
@@ -29,6 +30,11 @@ MICROSOFT_FILE = "client_microsoft.txt"
 _GUID = re.compile(r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
 
 
+def _ignored() -> bool:
+    """The tests set this, so a key file next to build.bat doesn't change what they check."""
+    return bool(os.environ.get("UNDERLAY_IGNORE_BUILT_IN_KEYS"))
+
+
 def bundle_dir() -> Path:
     """Where build.bat put the files: inside the exe, or the project folder in dev runs."""
     if getattr(sys, "frozen", False):
@@ -39,7 +45,7 @@ def bundle_dir() -> Path:
 @lru_cache(maxsize=1)
 def google() -> Optional[tuple[str, str]]:
     p = bundle_dir() / GOOGLE_FILE
-    if not p.is_file():
+    if _ignored() or not p.is_file():
         return None
     from . import google_sync
     try:
@@ -53,7 +59,7 @@ def google() -> Optional[tuple[str, str]]:
 def microsoft() -> str:
     p = bundle_dir() / MICROSOFT_FILE
     try:
-        cid = p.read_text(encoding="utf-8-sig").strip() if p.is_file() else ""
+        cid = p.read_text(encoding="utf-8-sig").strip() if p.is_file() and not _ignored() else ""
     except OSError:
         cid = ""
     if cid and not _GUID.match(cid):
