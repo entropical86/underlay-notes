@@ -241,4 +241,124 @@ Paulus had veel meegemaakt: honger, gevaar, gevangenschap, schipbreuk. Toch schr
 # Wees nergens bezorgd over | Filippenzen 4:4-7
 Paulus zat in de gevangenis toen hij een brief schreef aan zijn vrienden in Filippi. Je zou een klaagbrief verwachten, maar hij schreef: "Wees altijd blij. Maak je over niets zorgen, maar vertel God bij alles wat je nodig hebt, en dank hem. Dan zal de vrede van God, die alle begrip te boven gaat, je hart en je gedachten bewaken."
 > Leg je zorgen vanavond bij God, met een dankjewel erbij. Zijn vrede bewaakt je hart.
+
+# God sloot de deur | Genesis 7:11-16; 8:1
+De eerste druppels vielen toen Noach met zijn gezin en alle dieren aan boord ging. Buiten werd de lucht donker. Toen staat er een klein zinnetje: "En de Heer sloot de deur achter hem dicht." Noach hoefde dat niet zelf te doen. Binnen was het droog, terwijl de regen op het dak trommelde. En later, midden op al dat water, dacht God aan Noach en liet hij de wind waaien.
+> De deur mag dicht. Je bent binnen, en er wordt aan je gedacht.
+
+# Isaak in het avondveld | Genesis 24:62-67
+Isaak miste zijn moeder Sara, die gestorven was. Tegen de avond liep hij het veld in om na te denken. Toen hij opkeek, zag hij in de verte kamelen aankomen. Op een ervan zat Rebekka, die een lange reis had gemaakt om hem te ontmoeten. Ze trouwden en hij hield van haar. Zo vond Isaak troost na het verlies van zijn moeder.
+> Een stille avondwandeling maakt ruimte. Soms komt er troost aan, nog ver weg aan de horizon.
+
+# Twaalf bronnen | Exodus 15:22-27
+Drie dagen liep het volk door de woestijn zonder water. Eindelijk vonden ze een bron, maar het water was te bitter om te drinken. God wees Mozes een stuk hout aan. Hij gooide het in het water en het werd zoet. Daarna kwamen ze aan in Elim. Daar waren twaalf bronnen en zeventig palmbomen. Ze zetten er hun tenten op, vlak bij het water, en rustten uit.
+> Na de bittere bron kwam Elim. Er ligt ook voor jou een plek met schaduw en water op de route.
+
+# Dubbel op vrijdag | Exodus 16:22-30
+Elke dag verzamelde het volk in de woestijn manna, precies genoeg voor één dag. Maar op de zesde dag lag er dubbel zoveel. "Bewaar de rest voor morgen," zei Mozes. "Dan is het een rustdag voor de Heer." Deze keer bedierf het eten niet. Sommigen gingen op de zevende dag toch zoeken, uit gewoonte of uit zorg. Ze vonden niets. Het lag al klaar in hun tent.
+> Je mag stoppen met zoeken voor vandaag. Er is al voor je rust gezorgd.
+
+# Op adelaarsvleugels | Exodus 19:3-6
+Drie maanden na de vlucht uit Egypte sloeg het volk zijn tenten op bij de berg Sinaï. Ze hadden honger gekend, dorst en angst. God riep Mozes en gaf hem een boodschap mee. "Jullie hebben gezien hoe ik jullie op adelaarsvleugels gedragen heb en bij mij heb gebracht. Van alle volken zijn jullie mij bijzonder dierbaar." Toen ze achterom keken, zagen ze dat ze al die tijd gedragen waren.
+> Kijk eens terug op je weg. Op welk stuk werd jij gedragen?
+
+# Ik ga zelf mee | Exodus 33:12-17
+Mozes maakte zich zorgen over de lange weg die nog kwam. "U zegt dat ik dit volk moet leiden," zei hij tegen God, "maar u hebt niet gezegd wie u met mij meestuurt." God antwoordde: "Ik ga zelf mee, en ik zal je rust geven." Mozes vroeg het voor de zekerheid nog eens. En God zei opnieuw ja: "Want ik ken je bij je naam."
+> Je mag het gerust twee keer vragen. Het antwoord blijft: ik ga mee.
+
+# Schoenen die niet versleten | Deuteronomium 8:2-4; 29:4
+Veertig jaar trok het volk door de woestijn. Tegen het einde nodigde Mozes hen uit om even terug te kijken. "Denk aan de hele weg die God met jullie gegaan is. Je kleren zijn niet versleten en je voeten zijn niet opgezwollen, al die veertig jaar." Het waren geen spectaculaire wonderen. Misschien had niemand het zelfs opgemerkt. Maar elke dag hadden hun schoenen het gehouden.
+> Bedenk vanavond één klein ding dat vandaag stil en trouw goed bleef gaan.
+
+# Tot hier heeft God geholpen | 1 Samuel 7:10-12
+Het volk had zware jaren achter de rug, vol verlies en angst voor de Filistijnen. Nu was het gevaar eindelijk geweken. Samuel nam een grote steen, zette hem rechtop en noemde hem Eben-Haëzer, steen van de hulp. "Tot hier heeft de Heer ons geholpen," zei hij. Hij wist niet wat er nog zou komen. Maar tot hier, dat kon hij met zekerheid zeggen.
+> Je bent tot hier geraakt. Dat mag je vanavond even laten tellen.
+
+# De droom van de koning | Daniël 2:17-23
+Koning Nebukadnessar had een droom gehad en eiste dat iemand hem zou vertellen wat hij gedroomd had. Anders zouden alle wijzen sterven, ook Daniël. Daniël ging naar huis en vroeg zijn drie vrienden om samen met hem te bidden. Die nacht kreeg hij het antwoord. Voor hij naar de koning liep, nam hij eerst de tijd om te danken: "God weet wat in het donker verborgen is, en bij hem woont het licht."
+> Deel je zorg met vrienden en leg ze dan neer. Soms komt het antwoord in de nacht.
+
+# De koning kan niet slapen | Ester 6:1-11
+Op een nacht lag koning Ahasveros wakker. Hij liet zich voorlezen uit de kronieken van zijn rijk. Daar hoorde hij dat een zekere Mordechai hem ooit het leven had gered. "Hoe is die man beloond?" "Helemaal niet," zeiden zijn dienaren. De volgende dag reed Mordechai in koninklijke kleren door de stad. Net op tijd, want iemand had plannen om hem te doden. Door één slapeloze nacht keerde alles.
+> Er gebeurt veel goeds waar jij geen weet van hebt, ook terwijl jij slaapt.
+
+# Een lamp voor je voet | Psalm 119:105
+In de tijd van de Bijbel waren er geen straatlantaarns. Wie 's nachts op weg moest, droeg een klein olielampje in de hand. Daarmee zag je niet het hele pad, alleen de volgende stap. Daar dacht de dichter van deze psalm aan toen hij zong: "Uw woord is een lamp voor mijn voet, een licht op mijn pad." Stap na stap kwam je zo toch thuis.
+> Je hoeft vanavond niet het hele pad te zien. Licht voor één stap is genoeg.
+
+# Als een kind bij zijn moeder | Psalm 131
+Dit is een van de kortste liederen in de Bijbel. De dichter zegt dat hij niet meer bezig is met dingen die te groot en te moeilijk voor hem zijn. "Ik ben stil geworden, ik heb mijn ziel tot rust gebracht. Als een kind dat op schoot ligt bij zijn moeder, zo rustig is mijn ziel in mij." Zo'n kind vraagt even niets meer. Het is genoeg om daar te zijn.
+> Sommige vragen zijn te groot voor een avond. Je mag gewoon even op schoot.
+
+# Hij geeft het in de slaap | Psalm 127:1-2
+Een oud pelgrimslied, dat de naam van Salomo draagt, spreekt tot harde werkers. "Als God het huis niet bouwt, zwoegen de bouwers voor niets. Het heeft geen zin om vroeg op te staan en laat naar bed te gaan, en je brood met zorgen te eten. God geeft het zijn lieveling in de slaap." Alsof hij zegt: leg je gereedschap neer, het hangt niet allemaal van jou af.
+> Slapen is ook vertrouwen. De wereld draait vannacht door zonder jouw hulp.
+
+# Zaaien met tranen | Psalm 126
+De mensen die uit de ballingschap thuiskwamen, konden hun geluk niet geloven. "Het was alsof we droomden," zongen ze. "Onze mond was vol lachen." Maar er was nog veel kapot, en dus zongen ze verder: "Wie in tranen zaait, zal met gejuich oogsten. Wie huilend op weg gaat met zijn zak zaaigoed, komt zingend thuis met zijn armen vol schoven."
+> Tranen maken je werk niet waardeloos. Wat je vandaag zaaide, mag in alle rust groeien.
+
+# Tranen in een kruik | Psalm 56:9
+David was gevlucht en in handen gevallen van zijn vijanden in de stad Gat. Hij was bang, en dat schreef hij gewoon op. Midden in dat lied staat een teder beeld. "U houdt bij hoe vaak ik heb rondgezworven. Vang mijn tranen op in uw kruik. Staan ze niet allemaal in uw boek?" David geloofde dat er geen enkele traan verloren ging.
+> Je verdriet is niet onzichtbaar. Het wordt met zorg bewaard.
+
+# Het nest van de zwaluw | Psalm 84:2-5
+Een pelgrim verlangde naar de tempel van God. In gedachten zag hij de voorhoven al voor zich, en de vogels die er rondvlogen. "Zelfs de mus vindt een huis," zong hij, "en de zwaluw een nest waar ze haar jongen neerlegt, vlak bij uw altaren." Niemand joeg de vogels weg. Bij God was er plaats voor hun kleine nest van modder en strootjes.
+> Als er plaats is voor een zwaluw, dan is er zeker ook plaats voor jou.
+
+# Hij kent alle sterren bij naam | Psalm 147:3-5
+In deze psalm staan twee zinnen vlak naast elkaar. De eerste: "Hij geneest wie een gebroken hart heeft en verbindt hun wonden." De tweede: "Hij telt de sterren en roept ze allemaal bij hun naam." Dezelfde God die de hele sterrenhemel overziet, buigt zich over één mens met een wonde. Voor de dichter horen die twee dingen vanzelfsprekend samen.
+> Groot genoeg voor alle sterren, en dichtbij genoeg voor jouw hart.
+
+# Zo ver als het oosten | Psalm 103:8-14
+David kende zijn eigen fouten maar al te goed. Toch schreef hij een van de mildste liederen uit de Bijbel. "God is liefdevol en geduldig. Hij blijft niet boos. Zo ver als het oosten van het westen is, zo ver doet hij onze fouten van ons weg. Zoals een vader van zijn kinderen houdt, zo houdt hij van ons. Hij weet hoe we gemaakt zijn. Hij vergeet niet dat we stof zijn."
+> Hij weet dat je maar een mens bent. Je mag de fouten van vandaag loslaten.
+
+# De lammetjes in zijn arm | Jesaja 40:11
+Jesaja sprak tot mensen die moe waren en ver van huis. Hij vertelde hun over een machtige God die eraan kwam. En dan, onverwacht, werd zijn beeld heel zacht. "Als een herder zal hij voor zijn kudde zorgen. De lammetjes neemt hij in zijn armen, hij draagt ze tegen zijn borst. De moederschapen leidt hij rustig verder." Hij past zijn tempo aan de kleinste aan.
+> Je hoeft niet sneller te gaan dan je kunt. Wie moe is, wordt gedragen.
+
+# In zijn hand geschreven | Jesaja 49:14-16
+Het volk voelde zich in de steek gelaten. "God is ons vergeten," zeiden ze. Hij antwoordde met een vraag: "Kan een moeder haar baby vergeten? Zou ze niet houden van het kind dat ze gedragen heeft? En zelfs al zou zij het vergeten, ik vergeet jou nooit. Kijk, ik heb je naam in mijn handpalmen geschreven."
+> Je naam staat op een plek waar hij niet uitgewist wordt.
+
+# Het geknakte riet | Jesaja 42:1-4
+Jesaja beschreef hoe Gods dienaar zou zijn. Hij schreeuwt niet en maakt geen kabaal op straat. Een rietstengel die geknakt is, breekt hij niet af. Een lampje dat bijna uitgaat, dooft hij niet. Rustig en trouw brengt hij recht, en zelf raakt hij niet uitgeblust. Eeuwen later herkenden de vrienden van Jezus hem in die woorden.
+> Voel je je vanavond een flakkerend vlammetje? Er is iemand die zijn hand er beschermend omheen houdt.
+
+# Onder je eigen vijgenboom | Micha 4:1-4
+De profeet Micha leefde in een tijd van oorlog en onrecht. Toch zag hij iets anders voor zich. Volken smeden hun zwaarden om tot ploegen en hun speren tot snoeimessen. Niemand leert nog hoe je oorlog voert. En dan heel gewoon: iedereen zit rustig onder zijn eigen wijnstok en zijn eigen vijgenboom, en niemand hoeft nog bang te zijn.
+> Droom vannacht maar van die vijgenboom. Vrede begint met plekken waar niemand bang hoeft te zijn.
+
+# Toch zal ik zingen | Habakuk 3:17-19
+De profeet Habakuk had veel vragen aan God, en hij stelde ze allemaal. Aan het einde van zijn boek zijn de problemen niet opgelost. Toch schrijft hij: "Ook al bloeit de vijgenboom niet, ook al zijn er geen druiven, geen olijven en geen schapen in de stal, toch zal ik juichen om God. Hij geeft mij kracht. Hij maakt mijn voeten snel als die van een hert."
+> In dat ene woordje "toch" past een heleboel hoop.
+
+# De oude Hanna | Lucas 2:36-38
+Hanna was vierentachtig en al heel lang weduwe. Bijna haar hele leven bracht ze door in de tempel, waar ze dag en nacht bad. Op een dag kwamen er een jonge vader en moeder binnen met een baby. Hanna liep naar hen toe, zag het kind en begon God te danken. Daarna vertelde ze over hem aan iedereen die op betere tijden wachtte. Haar geduldige jaren kregen een stralende avond.
+> Trouw wachten is geen verloren tijd. Ook laat in het leven komt er licht.
+
+# Kom mee en rust wat uit | Marcus 6:30-32
+De leerlingen kwamen terug van hun eerste grote opdracht. Ze hadden zoveel te vertellen! Maar er liepen zoveel mensen in en uit dat ze niet eens tijd hadden om te eten. Jezus zag het. "Kom mee naar een rustige plek," zei hij, "alleen jullie, en rust een beetje uit." Ze stapten in een boot en voeren weg van de drukte.
+> Ook na goed werk mag je even wegvaren. Eet iets, adem uit, rust.
+
+# Toen de zon onderging | Marcus 1:32-34
+Het was een lange dag geweest in Kafarnaüm. De zon ging onder, de sabbat was voorbij, en toen kwamen de mensen. Ze brachten iedereen mee die ziek was of het moeilijk had. De hele stad stond bij de deur. Jezus stuurde hen niet weg omdat het al laat was. In het avondlicht maakte hij velen beter.
+> Je bent ook op het einde van de dag nog welkom, met alles wat je meebrengt.
+
+# De wijnstok en de ranken | Johannes 15:1-11
+Op hun laatste avond samen gaf Jezus zijn vrienden een beeld mee. "Ik ben de wijnstok en jullie zijn de ranken. Blijf in mij, dan blijf ik in jullie." Een rank hoeft niet te persen om druiven te maken. Ze blijft gewoon vastzitten aan de stam, en het sap doet zijn werk. "Dit zeg ik," voegde hij eraan toe, "om jullie mijn vreugde te geven, zodat die helemaal vol wordt."
+> Je hoeft vanavond niets te presteren. Verbonden blijven is genoeg.
+
+# Een gebed ook voor jou | Johannes 17:9-26
+Het was de avond voor zijn dood, en Jezus wist wat er zou komen. Toch bad hij hardop voor zijn vrienden: "Vader, bewaar hen. Laat hen één zijn." En toen keek hij verder, over de eeuwen heen. "Ik bid ook voor iedereen die door hun woorden in mij zal geloven." Op die donkere avond dacht hij aan mensen die nog geboren moesten worden.
+> Er is al voor je gebeden, lang voor jij wist hoe dat moest.
+
+# Een anker voor de ziel | Hebreeën 6:18-19
+De eerste christenen hadden het vaak zwaar, en sommigen wilden opgeven. Iemand schreef hun een lange brief met een beeld van op zee. "Onze hoop is als een anker voor de ziel, zeker en vast." Een anker houdt de golven niet tegen. Het ligt diep in de grond, waar niemand het ziet, en het schip blijft op zijn plaats terwijl het deint.
+> Je mag vannacht een beetje deinen. Het anker houdt.
+
+# Geen nacht meer | Openbaring 22:1-5
+Op de laatste bladzijde van de Bijbel kijkt Johannes naar een stad vol leven. Er stroomt een rivier door, helder als kristal. Aan beide kanten groeit de levensboom, die elke maand vruchten geeft, en zijn bladeren brengen genezing voor alle volken. "En er zal geen nacht meer zijn," schrijft hij. Niemand heeft nog een lamp nodig, want God zelf is hun licht.
+> Het grote verhaal eindigt in het licht. Slaap maar gerust.
 """

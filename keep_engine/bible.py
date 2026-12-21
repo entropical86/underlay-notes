@@ -134,9 +134,15 @@ def slot_key(day: date, slot: str) -> str:
     return f"{day.isoformat()}:{slot}"
 
 
+# The day the newest stories came in, and their place in each list. Counting from here means an
+# update starts with stories nobody has seen yet, instead of jumping to a random old one.
+NEW_FROM = date(2026, 12, 22)
+NEW_INDEX = 60
+
+
 def pick(day: date, slot: str, offset: int = 0) -> Story:
     lst = STORIES[slot]
-    return lst[(day.toordinal() + offset) % len(lst)]
+    return lst[(NEW_INDEX + (day - NEW_FROM).days + offset) % len(lst)]
 
 
 def dutch_date(day: date) -> str:

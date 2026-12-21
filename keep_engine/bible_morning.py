@@ -241,4 +241,124 @@ De schrijver van Psalm 118 had het moeilijk gehad. Hij had zich ingesloten gevoe
 # Alles nieuw | Openbaring 21:1-5
 Johannes zat als oude man verbannen op een eiland. Daar kreeg hij een visioen van een nieuwe hemel en een nieuwe aarde. Hij hoorde een stem: "God zal bij de mensen wonen. Hij zal alle tranen van hun ogen afvegen. Er zal geen dood meer zijn, geen verdriet, geen pijn." En degene op de troon zei: "Kijk, ik maak alles nieuw."
 > Het verhaal van de wereld eindigt met een nieuw begin.
+
+# De duif met het olijfblad | Genesis 8:6-12
+Wekenlang zag Noach alleen maar water. Hij liet een duif los, maar ze vond geen droge plek en kwam terug. Noach stak zijn hand uit en haalde haar weer naar binnen. Een week later probeerde hij het opnieuw. Tegen de avond kwam de duif terug met een vers olijfblad in haar snavel. Eén groen blaadje, en Noach wist: ergens groeit er weer iets.
+> Hoop begint vaak klein. Let vandaag op je eigen olijfblaadje.
+
+# Een nieuwe naam | Genesis 17:1-8
+Abram was negenennegentig toen God hem een nieuwe naam gaf. "Voortaan heet je Abraham, want ik maak je de vader van veel volken." Op dat moment had hij nog geen kind met Sara. Toch droeg hij vanaf die dag een naam die al over de toekomst vertelde. Telkens als iemand hem riep, hoorde hij opnieuw wat God hem beloofd had.
+> God ziet in jou ook al wat nog moet groeien.
+
+# Lea dankt | Genesis 29:31-35
+Lea voelde zich altijd de tweede keuze. Haar man Jakob hield meer van haar zus Rachel. Bij de geboorte van elk van haar eerste zonen hoopte ze dat hij haar nu eindelijk zou zien. Toen kwam haar vierde zoon. Deze keer zei ze: "Nu zal ik de Heer danken." Ze noemde hem Juda. Uit zijn familie zouden later koning David en ook Jezus komen.
+> God zag Lea toen ze zich vergeten voelde. Ook jij bent bij hem geen tweede keuze.
+
+# Twee dappere vroedvrouwen | Exodus 1:15-21
+De farao gaf twee vroedvrouwen, Sifra en Pua, een vreselijk bevel: ze moesten de pasgeboren jongetjes van het volk Israël doden. De vrouwen hadden eerbied voor God en deden het niet. Ze lieten de kinderen leven. Toen de farao hen ter verantwoording riep, bedachten ze een slim antwoord. God was goed voor hen, en het volk bleef groeien. De Bijbel heeft hun namen bewaard.
+> Gewone mensen die het goede kiezen, kunnen een hele toekomst redden.
+
+# Aäron komt je tegemoet | Exodus 4:10-16
+Mozes zag zijn opdracht niet zitten. "Ik ben geen vlotte prater," zei hij. "Ik kom moeilijk uit mijn woorden." God antwoordde dat hij zelf de mond van de mens gemaakt had en dat hij Mozes zou helpen. Toen Mozes nog altijd aarzelde, gaf God hem een maatje. "Je broer Aäron is al onderweg naar jou. Hij zal blij zijn als hij je ziet."
+> Terwijl jij nog twijfelt, kan de hulp al onderweg zijn.
+
+# Eindelijk vrij | Exodus 12:31-42
+Midden in de nacht kwam het bericht: het volk mocht gaan. Alles moest snel. Het deeg had geen tijd gehad om te rijzen, dus droegen ze het in hun baktroggen op de schouder. Na honderden jaren in Egypte stapten ze de vrijheid in, met oude mensen, kinderen en dieren. Die nacht waakte God zelf over hen.
+> Je hoeft niet helemaal klaar te zijn om op weg te gaan. Neem mee wat je hebt.
+
+# De staf die bloeide | Numeri 17
+Twaalf leiders legden elk hun staf in de heilige tent. Het waren droge stokken, al lang geen deel meer van een boom. De volgende morgen ging Mozes kijken. De staf van Aäron had knoppen gekregen, en bloesems, en er hingen zelfs rijpe amandelen aan. In één nacht was dood hout weer tot leven gekomen.
+> Wat er dor uitziet, kan opnieuw bloeien. Soms zie je het pas in de ochtend.
+
+# De vijf zussen | Numeri 27:1-7
+Machla, Noa, Chogla, Milka en Tirsa hadden hun vader verloren. Omdat er geen broers waren, zouden zij geen stuk land krijgen. De vijf zussen stapten samen naar Mozes, voor het oog van iedereen, en zeiden dat dit niet eerlijk was. Mozes legde hun vraag aan God voor. Het antwoord was duidelijk: "De zussen hebben gelijk." Ze kregen hun land, en de wet werd aangepast.
+> Durf te vragen wat eerlijk is. Je stem kan ook voor anderen een deur openen.
+
+# Kies het leven | Deuteronomium 30:11-20
+Mozes was oud en sprak het volk nog één keer toe. "Wat God vraagt, is niet te moeilijk en niet te ver weg," zei hij. "Je hoeft er niet voor naar de hemel te klimmen of de zee over te steken. Het woord is heel dichtbij, in je mond en in je hart. Vandaag leg ik het leven voor je neer. Kies dan het leven."
+> Elke ochtend mag je opnieuw kiezen voor wat je leven geeft.
+
+# Twaalf stenen | Jozua 4:1-9
+Het volk was veilig over de Jordaan. Voor ze verder trokken, vroeg Jozua aan twaalf mannen om elk een grote steen uit de rivierbedding te halen. Ze legden die neer op de plek waar ze die nacht sliepen. "Als je kinderen later vragen wat deze stenen betekenen," zei Jozua, "vertel dan hoe God ons hier door het water bracht."
+> Bewaar een herinnering aan wat goed is gegaan. Op een moeilijke dag geeft ze je moed.
+
+# David danst | 2 Samuel 6:12-15
+De ark van God werd naar Jeruzalem gebracht, en koning David kon niet stil blijven staan. Hij droeg een eenvoudig linnen kleed en danste met al zijn kracht voor de stoet uit. Rondom hem klonken gejuich en hoorngeschal. Niet iedereen vond dat gepast voor een koning. Maar David danste voor God, en zijn vreugde was groter dan zijn waardigheid.
+> Echte blijdschap mag je tonen, ook als iemand raar opkijkt.
+
+# De mantel van Elia | 2 Koningen 2:9-14
+Elisa had jaren met zijn leermeester Elia meegelopen. Nu was Elia weg, opgenomen in de hemel, en Elisa stond alleen aan de oever van de Jordaan. Op de grond lag Elia's mantel. Hij raapte hem op, sloeg ermee op het water en riep: "Waar is de Heer, de God van Elia?" Het water week uiteen. God was gebleven, ook nu Elia er niet meer was.
+> Wat je van een ander geleerd hebt, mag je verder dragen op jouw manier.
+
+# Goed nieuws bij de poort | 2 Koningen 7:3-11
+Een stad was omsingeld en er was niets meer te eten. Vier zieke mannen zaten buiten bij de poort. "Waarom zouden we hier blijven zitten?" zeiden ze, en ze liepen naar het kamp van de vijand. Het was leeg! Iedereen was gevlucht en het eten stond er nog. Ze aten hun buik vol en zeiden toen: "Dit is een dag van goed nieuws. Dat mogen we niet voor onszelf houden." Zo werd de hele stad gered.
+> Opstaan was hun eerste stap, delen de tweede. Welk goed nieuws kun jij vandaag doorgeven?
+
+# Het gebed van Jabes | 1 Kronieken 4:9-10
+Tussen een eindeloze lijst namen blijft de Bijbel even stilstaan bij één man. Zijn moeder had hem Jabes genoemd, een naam die aan pijn doet denken, omdat zijn geboorte zo zwaar was geweest. Maar Jabes liet zich niet vastzetten door zijn naam. Hij bad: "Zegen mij, geef me ruimte, blijf bij me en bescherm me." En God gaf hem wat hij vroeg.
+> Een moeilijk begin bepaalt niet hoe je verhaal verdergaat. Je mag om ruimte vragen.
+
+# Het koor voorop | 2 Kronieken 20:1-22
+Een groot leger trok op tegen koning Josafat. Hij was bang en bad eerlijk: "Wij weten niet wat we moeten doen, maar onze ogen zijn op u gericht." De volgende ochtend deed hij iets vreemds. Hij zette zangers vooraan, nog voor de soldaten. Ze zongen: "Dank de Heer, want zijn liefde duurt eeuwig." Nog voor er gevochten werd, viel de vijand uiteen.
+> Weet je niet wat je moet doen? Dat mag je gewoon zeggen. En een lied helpt je de dag door.
+
+# Het fundament ligt | Ezra 3:10-13
+De tempel van Jeruzalem was verwoest geweest. Nu waren de mensen terug uit de verre ballingschap en legden ze samen een nieuw fundament. Er stond nog geen muur, maar er klonken al trompetten en gezang. De jongeren juichten. Veel ouderen, die de eerste tempel nog gekend hadden, huilden. Het gejuich en het huilen liepen zo door elkaar dat je ze niet meer kon onderscheiden.
+> Bij een nieuw begin mogen blijdschap en verdriet samen bestaan.
+
+# De vreugde is je kracht | Nehemia 8:1-12
+Vroeg in de morgen verzamelde het volk zich op het plein. De priester Ezra las voor uit de wet van God, urenlang, en iedereen luisterde. De mensen begonnen te huilen, want ze beseften wat ze allemaal verkeerd hadden gedaan. "Wees niet verdrietig," zei Nehemia. "Ga lekker eten en drinken, en deel met wie niets heeft. De vreugde van de Heer is jullie kracht."
+> Blijf niet hangen in wat fout ging. Er staat een tafel klaar, met plaats voor jou en voor een ander.
+
+# Iets nieuws | Jesaja 43:16-19
+Het volk was ver van huis en leefde van herinneringen. Vroeger, ja, toen deed God grote dingen. Maar de profeet Jesaja bracht een boodschap die vooruitkeek. "Blijf niet staren naar wat voorbij is," zei God. "Ik ga iets nieuws beginnen. Het is al aan het ontkiemen, merk je het niet? Ik leg een weg aan door de woestijn en rivieren in de wildernis."
+> Misschien is er in jouw leven al iets nieuws aan het kiemen. Kijk vandaag eens goed.
+
+# De boom bij het water | Jeremia 17:7-8
+De profeet Jeremia leefde in een onrustige tijd. Toch gebruikte hij een heel rustig beeld. Wie op God vertrouwt, zei hij, lijkt op een boom die bij het water geplant is. Zijn wortels reiken tot in de beek. Als het heet wordt, blijven zijn bladeren groen. Ook in een jaar zonder regen maakt hij zich geen zorgen, en hij blijft vruchten dragen.
+> Zorg vandaag goed voor je wortels. Van daaruit kan de rest groeien.
+
+# Bij de pottenbakker | Jeremia 18:1-6
+God stuurde Jeremia naar het huis van een pottenbakker. Daar zat de man aan zijn draaischijf. De pot onder zijn handen mislukte. Jeremia keek wat er zou gebeuren. De pottenbakker gooide de klei niet weg. Hij kneedde ze opnieuw en maakte er een andere pot van, precies zoals hij het goed vond. "Zo ben jij in mijn hand," zei God.
+> Mislukt is nog niet verloren. Met dezelfde klei kan er iets nieuws ontstaan.
+
+# De beek die een rivier werd | Ezechiël 47:1-12
+Ezechiël zag in een visioen een dun straaltje water onder de drempel van de tempel vandaan komen. Een eind verder kwam het tot zijn enkels. Daarna tot zijn knieën, zijn heupen, en toen was het zo diep dat je er alleen nog in kon zwemmen. Overal waar het water kwam, begon het te leven. Zelfs de zoute zee werd fris, vol vis, met groene bomen langs de oever.
+> Een klein straaltje goedheid kan verder stromen dan jij kunt zien.
+
+# Een klein begin | Zacharia 4:6-10
+Zerubbabel moest de tempel weer opbouwen, maar het werk vorderde traag en veel mensen vonden het maar niets. Toen kreeg de profeet Zacharia een boodschap voor hem: "Het lukt niet door kracht of geweld, maar door mijn Geest. Jouw handen hebben de eerste steen gelegd, en jouw handen zullen het ook afmaken. Niemand mag lachen met de dag van het kleine begin."
+> Kijk niet neer op een klein begin. Elke voltooide klus is zo gestart.
+
+# De zon komt op | Maleachi 3:20
+Helemaal aan het einde van het Oude Testament staat een beeld van de vroege ochtend. De profeet Maleachi schrijft aan mensen die moe zijn van het wachten. Voor wie eerbied heeft voor God, zegt hij, zal de zon opgaan, met genezing in haar stralen. En jullie zullen naar buiten springen als kalfjes die voor het eerst uit de stal mogen.
+> Stel je dat kalfje eens voor, in de lentezon. Zoveel levensvreugde gunt God jou ook.
+
+# Maria op bezoek bij Elisabet | Lucas 1:39-56
+Maria had net gehoord dat ze een bijzonder kind zou krijgen. Ze haastte zich naar haar familielid Elisabet, die op hoge leeftijd ook zwanger was. Zodra Maria haar groette, sprong het kindje in Elisabets buik op van vreugde. "Wat een geluk dat jij hier bent!" riep Elisabet. Toen begon Maria te zingen over God, die gewone mensen optilt en hongerigen te eten geeft. Ze bleef drie maanden.
+> Groot nieuws wordt lichter en mooier als je het deelt met iemand die je begrijpt.
+
+# Zacharias vindt zijn stem terug | Lucas 1:57-66
+De oude priester Zacharias had maandenlang geen woord kunnen zeggen, sinds hij niet kon geloven dat hij nog vader zou worden. Toen werd zijn zoon geboren. De buren wilden het kind naar hem noemen, maar zijn vrouw Elisabet zei: "Hij heet Johannes." Zacharias vroeg een schrijfplankje en schreef precies hetzelfde. Op dat moment kon hij weer spreken. Zijn eerste woorden waren een lofzang.
+> Na een lange stilte kan er een lied komen.
+
+# Kom maar kijken | Johannes 1:35-42
+Twee mannen liepen aarzelend achter Jezus aan. Hij draaide zich om en vroeg: "Wat zoeken jullie?" Ze wisten niet goed wat ze moesten zeggen. "Meester, waar woont u?" Jezus gaf geen lange uitleg. "Kom maar kijken," zei hij. Ze bleven die hele dag bij hem. Een van hen was Andreas. Hij ging meteen zijn broer Simon halen, die later Petrus zou heten.
+> Je hoeft niet eerst alle antwoorden te hebben. Je bent welkom om te komen kijken.
+
+# Onder de vijgenboom | Johannes 1:43-51
+Filippus vertelde enthousiast over Jezus uit Nazaret. Natanaël haalde zijn schouders op. "Kan er uit Nazaret iets goeds komen?" "Kom zelf kijken," zei Filippus. Toen Jezus hem zag aankomen, zei hij: "Dat is nu eens een eerlijk mens." Natanaël was verbaasd. "Waar kent u mij van?" "Ik zag je al onder de vijgenboom, nog voor Filippus je riep." Zijn twijfel smolt weg.
+> Je wordt gezien met je eerlijke vragen erbij.
+
+# Jezus leest voor | Lucas 4:16-21
+In Nazaret, het dorp waar hij was opgegroeid, stond Jezus op in de synagoge om voor te lezen. Hij kreeg de boekrol van Jesaja en zocht een bepaalde plek op. Daar stond dat er goed nieuws is voor de armen, vrijheid voor gevangenen en nieuw zicht voor blinden. Hij rolde het boek op en ging zitten. Alle ogen waren op hem gericht. "Vandaag," zei hij, "is dit werkelijkheid geworden."
+> Goed nieuws is ook voor vandaag bedoeld.
+
+# De schat in de akker | Matteüs 13:44-46
+Een man was aan het werk op een akker en stootte op een verborgen schat. Hij verstopte hem weer en was zo blij dat hij alles verkocht wat hij had om die akker te kopen. Een koopman deed hetzelfde toen hij één heel mooie parel vond. "Zo is het met het koninkrijk van God," zei Jezus. Als je vindt wat echt waardevol is, geef je de rest met plezier uit handen.
+> Midden in een gewone werkdag kan er een schat onder je voeten liggen.
+
+# Blaas het vuurtje aan | 2 Timoteüs 1:3-7
+Timoteüs was jong en nogal verlegen, en hij had een zware taak gekregen. Zijn oude vriend Paulus schreef hem een brief vanuit de gevangenis. "Ik denk aan het geloof van je oma Loïs en je moeder Eunike, en ik weet dat het ook in jou leeft. Blaas het vuur dat God je gaf weer aan. Hij heeft ons geen bange geest gegeven, maar kracht, liefde en gezond verstand."
+> Er zit al een vonk in je. Vandaag mag je er zachtjes op blazen.
 """

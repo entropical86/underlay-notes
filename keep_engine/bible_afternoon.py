@@ -241,4 +241,124 @@ De leerlingen vroegen: "Wie is de belangrijkste in het koninkrijk van de hemel?"
 # Zout en licht | Matteüs 5:13-16
 Jezus zei tegen de gewone mensen die naar hem luisterden: "Jullie zijn het zout van de aarde. Jullie zijn het licht van de wereld. Je steekt toch geen lamp aan om ze onder een emmer te zetten? Je zet ze op een standaard, zodat iedereen in huis licht heeft. Laat jullie licht zo schijnen voor de mensen."
 > Jij hebt iets te geven. Laat het gerust zien.
+
+# Lot mag eerst kiezen | Genesis 13:5-12
+Abram en zijn neef Lot hadden zoveel dieren dat er te weinig gras was. Hun herders kregen ruzie. Abram was de oudste en had het recht om eerst te kiezen, maar hij zei: "Laten wij geen ruzie maken, we zijn familie. Kies jij maar. Ga jij naar links, dan ga ik naar rechts." Lot koos het groenste stuk. Abram kreeg de rest, en Gods belofte erbij.
+> Wie een ander laat voorgaan, komt niets tekort.
+
+# Abraham pleit voor de stad | Genesis 18:20-33
+Abraham hoorde dat het slecht zou aflopen met de stad Sodom. Hij kwam een stap dichter bij God staan. "Stel dat er vijftig goede mensen wonen?" Voor vijftig zou God de stad sparen. "En voor vijfenveertig? Voor veertig? Dertig? Twintig?" Abraham bleef vragen, beleefd en koppig, tot hij bij tien uitkwam. En telkens luisterde God en zei hij ja.
+> Opkomen voor anderen is nooit tijdverlies. God wordt niet moe van je vragen.
+
+# Juda stapt naar voren | Genesis 44:18-34
+Jaren geleden had Juda voorgesteld om zijn broer Jozef te verkopen. Nu dreigde de jongste, Benjamin, slaaf te worden in Egypte. Deze keer stapte Juda naar voren. "Laat de jongen naar huis gaan," zei hij tegen de onderkoning. "Neem mij in zijn plaats. Ik kan mijn vader dit verdriet niet aandoen." Hij wist niet dat hij tegen Jozef sprak. Die kon zijn tranen niet meer inhouden.
+> Mensen kunnen echt veranderen. Je oude fout hoeft niet je laatste woord te zijn.
+
+# Mozes helpt bij de put | Exodus 2:15-22
+Mozes was gevlucht en zat moe bij een waterput in een vreemd land. Zeven zussen kwamen water halen voor hun schapen, maar een paar herders joegen hen weg. Mozes stond op, hielp de vrouwen en gaf ook nog hun dieren te drinken. "Waar is die man nu?" vroeg hun vader. "Haal hem, hij moet mee-eten!" Zo vond de vluchteling een tafel, een thuis en later een gezin.
+> Ook als je zelf moe bent, kan een kleine hulp iets moois in gang zetten.
+
+# Te veel gekregen | Exodus 35:20-29; 36:3-7
+Er moest een heilige tent komen, en iedereen mocht helpen. De een bracht goud, de ander wol, hout of olie. Vrouwen die goed konden spinnen, sponnen garen in prachtige kleuren. Elke ochtend kwamen de mensen met nog meer. Tot de vaklui naar Mozes liepen: "Het volk brengt veel meer dan we nodig hebben!" Mozes moest laten omroepen dat ze mochten stoppen met geven.
+> Als iedereen geeft wat hij graag geeft, is er meer dan genoeg.
+
+# De rand van het veld | Leviticus 19:9-10
+Tussen de wetten van Israël staat een regel voor boeren. "Als je de oogst binnenhaalt, maai dan niet tot de uiterste rand van je veld. Raap ook niet op wat er blijft liggen. Laat dat over voor de arme en de vreemdeling." Zo kon iemand die niets had, zelf zijn eten verzamelen, met opgeheven hoofd. Aan de rand van elk veld lag een stukje zorg.
+> Laat in je dag een randje vrij voor iemand die het nodig heeft.
+
+# Zeventig helpers | Numeri 11:14-17, 24-29
+Mozes kon niet meer. "Ik kan dit volk niet in mijn eentje dragen," zei hij tegen God. "Het is te zwaar." God werd niet boos. Hij liet Mozes zeventig wijze mensen kiezen en gaf hun ook van zijn Geest, zodat ze de last samen konden dragen. Toen er nog twee anderen begonnen te profeteren, wilde Jozua hen tegenhouden. Maar Mozes zei: "Had iedereen die gave maar!"
+> Zeggen dat het te zwaar is, kan het begin van hulp zijn.
+
+# De ezelin die beter keek | Numeri 22:21-35
+Bileam reed op zijn ezelin naar een klus die niet deugde. Drie keer stopte het dier of week het uit, en drie keer sloeg Bileam haar. Toen liet God de ezelin spreken: "Wat heb ik je misdaan? Heb ik ooit eerder zo gedaan?" "Nee," moest Bileam toegeven. Pas toen zag hij wat zij al lang zag: een engel die de weg versperde. Zijn ezelin had zijn leven gered.
+> Gaat er iets tegen je zin? Misschien ziet een ander iets wat jij nog niet ziet.
+
+# Twee tegen tien | Numeri 13:25-14:9
+Twaalf verkenners kwamen terug uit het nieuwe land met een tros druiven die zo groot was dat twee mannen hem moesten dragen. Tien van hen waren bang. "Er wonen reuzen! We voelden ons zo klein als sprinkhanen." Het hele volk begon te klagen. Alleen Jozua en Kaleb zeiden: "Het is een heel goed land. God is met ons, wees niet bang." Ze hadden hetzelfde gezien, maar ze keken met vertrouwen.
+> Je mag de reuzen zien. Vergeet dan ook de druiven niet.
+
+# Kruiken en fakkels | Rechters 7
+Gideon had tweeëndertigduizend man, maar God vond dat te veel. Wie bang was, mocht naar huis. Daarna bleven er na nog een proef maar driehonderd over. Ze kregen elk een hoorn en een kruik met een fakkel erin. Midden in de nacht bliezen ze op hun hoorn en sloegen ze de kruiken stuk. Overal was plots licht en lawaai. Het grote leger van de vijand sloeg op de vlucht.
+> Je hebt geen overmacht nodig. Een klein groepje met licht kan veel doen.
+
+# Een gelijk deel voor iedereen | 1 Samuel 30:9-10, 21-25
+David en zijn mannen achtervolgden een roversbende. Tweehonderd man waren te moe om verder te gaan en bleven bij de spullen achter. Toen de anderen met de buit terugkwamen, zeiden er een paar: "Zij krijgen niets, ze zijn niet meegegaan." David schudde zijn hoofd. "Wat we hebben, kregen we van God. Wie bij de spullen bleef, krijgt evenveel als wie vocht." Dat werd voortaan de regel.
+> Ook op een dag waarop je te moe bent om mee te gaan, hoor je er helemaal bij.
+
+# Water uit Betlehem | 2 Samuel 23:13-17
+David zat verscholen in een grot en zuchtte: "Kon ik maar eens drinken uit de put van Betlehem." Drie vrienden hoorden het. Ze slopen dwars door het kamp van de vijand, schepten water en brachten het hem. David was er stil van. Hij vond het te kostbaar om zomaar op te drinken. Hij goot het uit als een geschenk voor God, uit eerbied voor wat zijn vrienden gewaagd hadden.
+> Vriendschap luistert ook naar een zucht. Laat iemand weten wat zijn moeite voor jou betekent.
+
+# Barzillai brengt bedden | 2 Samuel 17:27-29
+Koning David was op de vlucht voor zijn eigen zoon. Uitgeput kwam hij met zijn mensen in de woestijn aan. Daar stond de oude Barzillai met twee anderen te wachten. Ze hadden bedden bij zich, schalen en kruiken, en ook tarwe, bonen, linzen, honing en kaas. "Jullie zullen wel honger en dorst hebben, en moe zijn," zeiden ze. Ze hielden geen toespraak. Ze dekten de tafel.
+> Op een zware dag zijn een bed en een bord eten soms de beste preek.
+
+# De koningin met de moeilijke vragen | 1 Koningen 10:1-9
+De koningin van Seba had veel gehoord over de wijsheid van Salomo, maar ze wilde het zelf nagaan. Ze maakte een verre reis, met kamelen vol specerijen en goud, en met een hoofd vol lastige vragen. Ze vroeg hem alles wat haar bezighield. Salomo nam er de tijd voor en gaf overal antwoord op. "Ik geloofde het niet tot ik het zag," zei ze. "En ze hadden me nog niet eens de helft verteld!"
+> Nieuwsgierigheid is een gave. Goede vragen zijn een lange reis waard.
+
+# Twintig broden | 2 Koningen 4:42-44
+Er was hongersnood in het land. Een man bracht de profeet Elisa twintig gerstebroden, vers van de eerste oogst. "Geef ze aan de mensen," zei Elisa. Zijn knecht keek naar de groep en telde. "Hoe kan ik hiermee honderd man te eten geven?" "Deel maar uit," zei Elisa. "God zegt dat er zelfs over zal blijven." Iedereen at, en er was brood over.
+> Begin met uitdelen wat er is. Het reikt vaak verder dan je berekend had.
+
+# Een feestmaal voor de vijand | 2 Koningen 6:18-23
+Soldaten waren op pad gestuurd om de profeet Elisa gevangen te nemen. In plaats daarvan stonden ze plots zelf midden in de hoofdstad van Israël, omsingeld. "Zal ik ze doden?" vroeg de koning. "Nee," zei Elisa, "geef ze brood en water en laat ze naar huis gaan." De koning richtte een groot feestmaal aan. De soldaten aten, dronken en vertrokken. De rovers uit hun land kwamen niet meer terug.
+> Een gedekte tafel kan een ruzie stoppen die met kracht nooit zou eindigen.
+
+# Lompen onder de oksels | Jeremia 38:7-13
+De profeet Jeremia was in een diepe put gegooid en zakte weg in de modder. Ebed-Melech, een Ethiopiër aan het hof, hoorde ervan en liep recht naar de koning. "Dit is slecht," zei hij, "hij gaat daar dood." Hij mocht hem redden. Ebed-Melech nam touwen, maar ook oude lappen. "Leg die onder je oksels," riep hij naar beneden, "dan snijden de touwen niet." Zo trokken ze hem omhoog.
+> Moed redt, en zachtheid denkt aan de lappen. Samen zijn ze goud waard.
+
+# Ieder een stukje muur | Nehemia 3
+De muur rond Jeruzalem lag in puin. Nehemia verdeelde het werk, en de Bijbel somt trouw op wie er meedeed. Priesters bouwden naast goudsmeden. Een parfummaker herstelde een stuk, en Sallum werkte samen met zijn dochters. Velen bouwden gewoon het deel vlak voor hun eigen huis. Niemand deed alles. Maar stuk aan stuk groeide er een muur rond de hele stad.
+> Jij hoeft alleen jouw stukje te doen. Naast je is er ook iemand bezig.
+
+# De sterke vrouw | Spreuken 31:10-31
+Het boek Spreuken eindigt met een lofzang op een vrouw. Ze werkt met wol en vlas, koopt een akker en plant er een wijngaard. Ze zorgt voor haar gezin en opent haar handen voor wie arm is. Ze lacht de dag van morgen toe. Wat ze zegt is wijs en vriendelijk. "Geef haar de eer die ze verdient," besluit het lied, "en laat haar werk haar prijzen."
+> Is er iemand wiens dagelijkse zorg je gewoon bent gaan vinden? Zeg vandaag eens dank je wel.
+
+# Twee is beter dan één | Prediker 4:9-12
+De Prediker had veel gezien in zijn leven en vond veel dingen lucht en leegte. Maar over vriendschap was hij beslist. "Twee zijn beter af dan één. Als de ene valt, helpt de andere hem overeind. Als het koud is, houden ze elkaar warm. Eén alleen kan worden overweldigd, maar met twee houd je stand. En een touw van drie strengen breekt niet snel."
+> Vandaag kun jij de hand zijn die iemand overeind helpt, of er zelf een vastpakken.
+
+# De knechten en het geld | Matteüs 25:14-23
+Een man ging op reis en vertrouwde zijn geld toe aan zijn knechten, elk naar wat hij aankon. De een kreeg vijf talenten, een ander twee. Ze gingen er meteen mee aan de slag en verdubbelden het. Toen de heer terugkwam, kregen ze allebei precies dezelfde woorden te horen, wie met vijf begon en wie met twee: "Goed gedaan! Kom binnen en vier feest met mij."
+> Je hoeft niet te kijken naar wat een ander kreeg. Doe iets moois met wat jij hebt.
+
+# Je hebt het voor mij gedaan | Matteüs 25:31-40
+Jezus vertelde over een koning die tegen de mensen zei: "Ik had honger en jullie gaven mij te eten. Ik was een vreemdeling en jullie namen mij op. Ik was ziek en jullie zochten mij op." De mensen keken elkaar verbaasd aan. "Wanneer hebben we dat dan gedaan?" De koning antwoordde: "Alles wat je deed voor een van de minsten, heb je voor mij gedaan."
+> De kleine dingen waar je zelf niet meer aan denkt, zijn niet vergeten.
+
+# Hoe vaak moet ik vergeven? | Matteüs 18:21-22
+Petrus had er goed over nagedacht. "Heer, hoe vaak moet ik iemand vergeven? Zeven keer?" Dat vond hij zelf al heel gul. Jezus antwoordde: "Geen zeven keer, maar zeventig keer zeven." Petrus begon misschien te rekenen, maar dat was juist de bedoeling niet. Wie zo vaak vergeeft, raakt vanzelf de tel kwijt.
+> Vergeven mag tijd kosten. Elke keer dat het lukt, wordt je eigen hart ook lichter.
+
+# De vrouw die weer rechtop stond | Lucas 13:10-17
+Achttien jaar lang liep ze krom. Ze zag vooral de grond en de voeten van andere mensen. Op een sabbat was ze in de synagoge, en Jezus merkte haar op. Hij riep haar bij zich, legde zijn handen op haar en zei: "Je bent vrij." Meteen kon ze rechtop staan. Ze keek mensen weer in de ogen en dankte God. Toen iemand klaagde over de regels, kwam Jezus voor haar op.
+> Zie wie er gebogen gaat. Een vriendelijk woord kan iemand al een beetje rechter doen staan.
+
+# Effata, ga open | Marcus 7:31-37
+Ze brachten een man bij Jezus die doof was en bijna niet kon praten. Jezus nam hem apart, weg van de drukte. Hij raakte zijn oren en zijn tong aan, zodat de man kon voelen wat er gebeurde. Toen keek hij op naar de hemel, zuchtte en zei: "Effata." Dat betekent: ga open. De man hoorde geluid, en de woorden kwamen vanzelf.
+> Jezus sprak de taal die deze man kon verstaan. Neem ook jij even de tijd voor één mens.
+
+# Simon draagt mee | Marcus 15:21
+Simon uit Cyrene kwam net van het land en liep toevallig voorbij. Op straat ging Jezus gebukt onder een zwaar kruis. De soldaten grepen Simon vast: hij moest het dragen. Hij had er niet om gevraagd. Toch liep hij dat stuk mee en nam hij het gewicht over. Marcus noemt ook de namen van zijn zonen, Alexander en Rufus, alsof zijn lezers hen goed kenden.
+> Een eind meelopen met iemand die het zwaar heeft, wordt nooit vergeten.
+
+# De neef van Paulus | Handelingen 23:12-24
+Paulus zat gevangen, en meer dan veertig mannen hadden gezworen hem te doden. Zijn neefje ving het plan op. De jongen ging naar de kazerne en vertelde het aan zijn oom. Paulus liet hem naar de commandant brengen. Die nam hem bij de hand, ging met hem apart staan en luisterde. Dezelfde nacht werd Paulus met een grote groep soldaten in veiligheid gebracht.
+> Zijn naam kennen we niet, zijn moed wel. Wat jij opmerkt en durft te zeggen, kan het verschil maken.
+
+# Zeven mensen voor het eten | Handelingen 6:1-7
+De eerste gemeente groeide snel, en er liep iets mis. Bij het uitdelen van het eten werden sommige weduwen vergeten, vooral wie Grieks sprak. De apostelen luisterden naar de klacht. Ze lieten zeven betrouwbare mensen kiezen om het beter te regelen, onder wie Stefanus en Filippus. Hun taak was eerlijk eten verdelen, en ze kregen er een plechtige zegen voor.
+> Een klacht ernstig nemen is ook liefde. En praktisch werk verdient een zegen.
+
+# Eén lichaam | 1 Korintiërs 12:12-26
+In Korinte vonden sommigen zichzelf belangrijker dan anderen. Paulus schreef hun een grappige vergelijking. "Stel dat de voet zegt: ik ben geen hand, dus ik hoor er niet bij. Of dat het hele lichaam oog was, waarmee zou je dan horen? Het oog kan niet tegen de hand zeggen dat het haar niet nodig heeft. Als één deel pijn heeft, lijden ze allemaal mee. Krijgt één deel eer, dan zijn ze allemaal blij."
+> Er is een plek die precies bij jou past, en zonder jou mist het geheel iets.
+
+# Onesimus mag terug | Filemon 1:8-20
+Onesimus was een slaaf die bij zijn meester Filemon was weggelopen. In de stad waar Paulus gevangenzat, werden ze vrienden. Paulus stuurde hem terug met een brief op zak. "Ontvang hem zoals je mij zou ontvangen," schreef hij, "als een geliefde broer, en niet meer als slaaf. En als hij je iets schuldig is, zet het dan op mijn rekening."
+> Wat een geschenk als iemand voor je instaat. Voor wie zou jij een goed woord kunnen doen?
 """
