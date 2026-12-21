@@ -14,11 +14,11 @@ from keep_engine import bible  # noqa: E402
 T = dict(bible.DEFAULT_TIMES)
 
 
-def test_sixty_stories_per_part_of_the_day():
+def test_ninety_stories_per_part_of_the_day():
     for slot in bible.SLOTS:
         stories = bible.STORIES[slot]
-        assert len(stories) == 60, slot
-        assert len({s.title for s in stories}) == 60
+        assert len(stories) == 90, slot
+        assert len({s.title for s in stories}) == 90
         for s in stories:
             assert s.title and s.text and s.thought, s
             assert re.search(r"\d", s.ref), s.ref
@@ -49,12 +49,24 @@ def test_next_change():
     assert bible.next_change(datetime(2026, 12, 4, 6, 0), T) == datetime(2026, 12, 4, 8, 0)
 
 
-def test_a_new_story_every_day_for_sixty_days():
+def test_a_new_story_every_day_for_ninety_days():
     start = date(2026, 12, 4)
     for slot in bible.SLOTS:
-        seen = {bible.pick(date.fromordinal(start.toordinal() + i), slot).title for i in range(60)}
-        assert len(seen) == 60
+        seen = {bible.pick(date.fromordinal(start.toordinal() + i), slot).title for i in range(90)}
+        assert len(seen) == 90
         assert bible.pick(start, slot, 1) == bible.pick(date(2026, 12, 5), slot)
+
+
+def test_the_new_stories_come_first():
+    for slot in bible.SLOTS:
+        for i in range(30):
+            day = date.fromordinal(bible.NEW_FROM.toordinal() + i)
+            assert bible.pick(day, slot) == bible.STORIES[slot][60 + i]
+
+
+def test_no_story_twice():
+    every = [s for slot in bible.SLOTS for s in bible.STORIES[slot]]
+    assert len({s.title for s in every}) == len({s.ref for s in every}) == len(every) == 270
 
 
 def test_settings_survive_junk():
