@@ -297,9 +297,9 @@ Tray icon > **Bible story**. One blue note on the desktop gets a new uplifting B
 times a day: in the morning (08:00), the afternoon (13:00) and the evening (19:00).
 
 - Morning stories are about hope and new beginnings, afternoon stories about strength and
-  kindness, evening stories about rest and trust. 60 of each, retold in plain Dutch, with the
+  kindness, evening stories about rest and trust. 90 of each, retold in plain Dutch, with the
   Bible reference at the bottom. They are built into the app, so no internet is needed.
-- Every day moves one story further, so you get two months without a repeat.
+- Every day moves one story further, so you get three months without a repeat.
 - **Another story** (also in the note's ⋯ menu) gives a different one right away.
 - **Times and notification…** changes the three times and turns the small notification off.
 - Off until you switch it on. If it was on in Keep Engine 1.9, it stays on with the same note.

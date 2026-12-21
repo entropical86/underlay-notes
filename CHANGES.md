@@ -1,5 +1,10 @@
 # What's new
 
+## 2.1.2
+
+- **90 new Bible stories**: 30 more for the morning, the afternoon and the evening, so 270 in all
+  and three months without a repeat. The new ones come first.
+
 ## 2.1.1
 
 - **Signed** with a code signing certificate (publisher: Nicky Van Oostveldt), so Windows shows
