@@ -57,7 +57,7 @@ set PYI_OPTS=--noconfirm --onefile --windowed --icon icon.ico --exclude-module t
   --exclude-module pkg_resources ^
   --hidden-import win32com.client --hidden-import pythoncom --hidden-import pywintypes --hidden-import win32timezone ^
   --collect-submodules icalendar --collect-data icalendar --collect-submodules recurring_ical_events ^
-  --collect-submodules x_wr_timezone --collect-data tzdata
+  --collect-submodules x_wr_timezone --collect-data tzdata --add-data "keep_engine/fonts:keep_engine/fonts"
 
 REM The app's own Google / Microsoft sign-in keys (see README, "Sign-in keys"). Bundled only if present.
 set PYI_DATA=
