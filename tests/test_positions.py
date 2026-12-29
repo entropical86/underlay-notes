@@ -95,6 +95,7 @@ SCRIPT = textwrap.dedent(r"""
     ctl._sync_tray_menu(); assert lock.isChecked()
     ctl.set_locked(False)
     w.apply_style(); app.processEvents()
+    w._hover = True; w._update_header_visibility()      # the grip only shows under the mouse
     assert w.grip.isVisible()
 
     # Underlay Notes' own tidy-up ("Bring notes back on screen") is saved

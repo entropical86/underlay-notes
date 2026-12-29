@@ -114,6 +114,8 @@ SCRIPT = textwrap.dedent(r"""
     ctl.notify = lambda text, error=False: toasts.append(text)
     QTest.qWait(3000)                      # past the startup check
 
+    ctl.set_look({**ctl.look, "theme": "menu_dark"})      # Lamplight has its own story layout: test_lamplight
+
     # the Outlook builds (dad's too) start with it off, but it's in the tray menu
     s = ctl.bible_settings()
     assert s["enabled"] is False and s["note_id"] == ""

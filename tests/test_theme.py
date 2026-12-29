@@ -51,7 +51,7 @@ def test_whole_note_opacity_fades_text():
 def test_blur_removes_shadow_margin():
     pal = theme.resolve(theme.normalize_look({"blur": "blur"}), "YELLOW")
     assert pal.margin(8) == 0
-    pal = theme.resolve(theme.normalize_look({"blur": "off", "shadow": True}), "YELLOW")
+    pal = theme.resolve(theme.normalize_look({"theme": "menu_dark", "blur": "off", "shadow": True}), "YELLOW")
     assert pal.margin(8) == 8
 
 
