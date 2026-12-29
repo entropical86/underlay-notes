@@ -1,5 +1,17 @@
 # What's new
 
+## 2.2.1
+
+- **New look: Lamplight**, now the standard. Your notes switch over once; **Appearance > Put my old
+  look back** undoes that. Each note is softly lit from above in its own
+  colour, with its own font (Underlay Sans, comes with the app) and more room between the lines.
+- In Lamplight, the buttons only show while the mouse is over the note, and checklists get round
+  ticks, a thin progress line and a count.
+- In Lamplight, the **Bible story** is laid out like a page and its light follows the day: gold in
+  the morning, sea green in the afternoon, amber in the evening. Give the note another colour and
+  it keeps that one.
+- The other styles are all still there and look the same as before.
+
 ## 2.1.3
 
 - **90 more Bible stories**: 30 for the morning, the afternoon and the evening, so 360 in all and

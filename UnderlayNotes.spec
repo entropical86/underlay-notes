@@ -2,7 +2,7 @@
 from PyInstaller.utils.hooks import collect_data_files
 from PyInstaller.utils.hooks import collect_submodules
 
-datas = []
+datas = [('keep_engine/fonts', 'keep_engine/fonts')]
 hiddenimports = ['win32com.client', 'pythoncom', 'pywintypes', 'win32timezone']
 datas += collect_data_files('icalendar')
 datas += collect_data_files('tzdata')

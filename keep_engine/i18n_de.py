@@ -732,6 +732,14 @@ DE = {
         'Haftnotizen für Ihren Desktop. Sie liegen hinter Ihren Fenstern, direkt auf dem Hintergrundbild, und stören so nie bei der Arbeit.',
     'Stop':
         'Stopp',
+    "Your notes have a new look: Lamplight. Rather have the old one? Choose Appearance in the tray menu, then 'Put my old look back'.":
+        'Deine Notizen haben einen neuen Look: Lampenlicht. Lieber der alte? Wähle Aussehen im Menü des Symbols neben der Uhr und dann „Meinen alten Look zurückholen“.',
+    'Put my old look back':
+        'Meinen alten Look zurückholen',
+    'Lamplight':
+        'Lampenlicht',
+    '{done} of {n}':
+        '{done} von {n}',
     'Stripe on the left':
         'Streifen links',
     'Stripe width':

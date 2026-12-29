@@ -732,6 +732,14 @@ FR = {
         "Des notes autocollantes pour votre bureau. Elles se placent derrière vos fenêtres, directement sur le fond d'écran : elles ne gênent jamais votre travail.",
     'Stop':
         'Arrêter',
+    "Your notes have a new look: Lamplight. Rather have the old one? Choose Appearance in the tray menu, then 'Put my old look back'.":
+        "Vos notes ont un nouveau style : Lumière de lampe. Vous préférez l'ancien ? Choisissez Apparence dans le menu de l'icône près de l'horloge, puis « Remettre mon ancien style ».",
+    'Put my old look back':
+        'Remettre mon ancien style',
+    'Lamplight':
+        'Lumière de lampe',
+    '{done} of {n}':
+        '{done} sur {n}',
     'Stripe on the left':
         'Bande à gauche',
     'Stripe width':

@@ -94,8 +94,8 @@ Windows SmartScreen may warn the first time because the exe is not signed. Click
 Tray icon (or ⋯ on a note) > **Appearance…**. Changes show on your notes right away, with a
 preview on a sample wallpaper.
 
-- **Styles**: Google Keep colours, Context menu dark / light / follow Windows, Context menu glass
-  (acrylic, like the Windows 11 right-click menu), Aero glass (Windows 7) with or without a frosted
+- **Styles**: Lamplight (the standard: each note lit from above in its own colour), Google Keep colours, Context
+  menu dark / light / follow Windows, Context menu glass (acrylic, like the Windows 11 right-click menu), Aero glass (Windows 7) with or without a frosted
   writing area. Picking a style loads its recommended settings; everything stays adjustable.
 - **Transparency**: *Background* makes only the card see-through (text stays solid);
   *Whole note* fades everything.

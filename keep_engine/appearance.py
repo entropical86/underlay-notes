@@ -124,7 +124,7 @@ class Preview(QWidget):
                 p.drawTiledPixmap(card, self._noise)
             p.restore()
 
-        theme.paint_shadow(p, card, pal, 8)
+        theme.paint_shadow(p, card, pal, pal.margin(8))
         theme.paint_card(p, card, pal)
         self._paint_sample(p, card, pal, look)
         p.end()
@@ -133,19 +133,21 @@ class Preview(QWidget):
         size = look["font_size"]
         base = QFont(look["font_family"]) if look["font_family"] else QFont()
         title_f = QFont(base)
-        title_f.setPointSizeF(size + 1)
+        title_f.setPointSizeF(size + (3 if pal.lamp else 1))
         title_f.setWeight(QFont.DemiBold if look["title_bold"] else QFont.Normal)
         body_f = QFont(base)
         body_f.setPointSizeF(size)
         small_f = QFont(base)
         small_f.setPointSizeF(max(7, size - 2))
 
-        left = theme.text_left(pal) if pal.accent_style in ("dot", "stripe") else 10
-        hy = card.top() + theme.HEADER_H / 2
+        left = theme.text_left(pal) if pal.lamp or pal.accent_style in ("dot", "stripe") else 10
+        hy = card.top() + pal.header_h / 2
         title = _("Groceries")
         p.setFont(title_f)
         fm = QFontMetricsF(title_f)
         ty = hy + fm.ascent() / 2 - fm.descent() / 2
+        if pal.lamp:
+            ty = hy + fm.capHeight() / 2
         if pal.glow:
             for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (1, 1), (-1, 1), (1, -1), (0, 2), (0, -2)):
                 p.setPen(QColor(255, 255, 255, int(70 * pal.opacity)))
@@ -160,18 +162,24 @@ class Preview(QWidget):
             p.drawText(QPointF(card.right() - 24, ty), "⋯")
 
         pr = theme.panel_rect(card, pal)
-        inner = pr.adjusted(6, 4, -6, -4) if pr is not None else card.adjusted(left, theme.HEADER_H + 6, -10, -10)
+        inner = pr.adjusted(6, 4, -6, -4) if pr is not None else card.adjusted(left, pal.header_h + 6, -left if pal.lamp else -10, -10)
         if pr is None and pal.accent_style == "stripe":
             inner.adjust(2, 0, 0, 0)
+        tight = 0.8 if pal.lamp else 1.0       # its font already has room between the lines
+        if pal.lamp:
+            theme.paint_progress(p, QRectF(inner.left(), inner.top() - 4, inner.width(), 3), pal, 0.5)
+            inner.adjust(0, 6, 0, 0)
         p.setFont(body_f)
         fm = QFontMetricsF(body_f)
         y = inner.top() + fm.ascent()
         p.setPen(pal.text)
         p.drawText(QPointF(inner.left(), y), _("Pick up on the way home:"))
-        y += fm.height() * 1.45
+        y += fm.height() * 1.45 * tight
         for text, done in ((_("Oat milk"), True), (_("Basil"), False), (_("Lemons"), False), (_("Coffee beans"), True)):
             box = QRectF(inner.left(), y - fm.ascent() + 1, 13, 13)
-            if done:
+            if pal.lamp:
+                theme.paint_tick(p, QRectF(box.left(), y - fm.capHeight() / 2 - 8, 16, 16), pal, done)
+            elif done:
                 p.setPen(Qt.NoPen)
                 p.setBrush(pal.check_fill)
                 p.drawRoundedRect(box, 3, 3)
@@ -187,8 +195,8 @@ class Preview(QWidget):
             f.setStrikeOut(done)
             p.setFont(f)
             p.setPen(pal.subtext if done else pal.text)
-            p.drawText(QPointF(inner.left() + 20, y), text)
-            y += fm.height() * 1.35
+            p.drawText(QPointF(inner.left() + (26 if pal.lamp else 20), y), text)
+            y += fm.height() * 1.35 * tight
         p.setFont(small_f)
         p.setPen(pal.subtext)
         p.drawText(QPointF(inner.left(), min(inner.bottom() - 2, y + 4)), "#" + _("home"))
@@ -375,9 +383,12 @@ class AppearanceDialog(QDialog):
 
         btns = QHBoxLayout()
         reset = QPushButton(_("Reset to defaults"))
+        self.old_look = QPushButton(_("Put my old look back"))
+        self.old_look.clicked.connect(self._old_look)
         close = QPushButton(_("Close"))
         close.setDefault(True)
         btns.addWidget(reset)
+        btns.addWidget(self.old_look)
         btns.addStretch(1)
         btns.addWidget(close)
         form_lay.addLayout(btns)
@@ -438,6 +449,7 @@ class AppearanceDialog(QDialog):
     # ---------------------------------------------------------- load / sync
     def load(self):
         self.look = dict(self.ctl.look)
+        self.old_look.setVisible(isinstance(self.ctl.store.settings.get("old_look"), dict))
         self._sync_widgets()
 
     def _sync_widgets(self):
@@ -477,8 +489,9 @@ class AppearanceDialog(QDialog):
         self.aero_tint.setEnabled(aero)
         self.aero_color.setEnabled(aero and lk["aero_tint"] == "custom")
         self.aero_panel.setEnabled(aero)
-        self.accent.setEnabled(not aero)
-        self.stripe.setEnabled(not aero and lk["accent_style"] == "stripe")
+        own = aero or lk["theme"] == "lamplight"       # these show the note colour their own way
+        self.accent.setEnabled(not own)
+        self.stripe.setEnabled(not own and lk["accent_style"] == "stripe")
         self.font.setEnabled(not self.sys_font.isChecked())
         self.text_color.setEnabled(not self.auto_text.isChecked())
         self.shadow.setEnabled(lk["blur"] == "off")
@@ -517,6 +530,11 @@ class AppearanceDialog(QDialog):
     def _preset_chosen(self, _index: int):
         key = self.preset.currentData()
         values = next(v for k, _l, v in theme.PRESETS if k == key)
+        was, now = self.look["theme"] == "lamplight", values["theme"] == "lamplight"
+        if now and not was:
+            theme.enter_lamplight(self.look)
+        elif was and not now:
+            theme.leave_lamplight(self.look)
         self.look.update(values)
         self.look["preset"] = key
         self.look = theme.normalize_look(self.look)
@@ -534,6 +552,12 @@ class AppearanceDialog(QDialog):
             return
         self.look["text_color"] = "" if self.auto_text.isChecked() else self.text_color.color.name()
         self._changed()
+
+    def _old_look(self):
+        """Exactly what the notes looked like before the update to Lamplight."""
+        self.look = theme.normalize_look(self.ctl.store.settings.get("old_look"))
+        self._sync_widgets()
+        self._apply_timer.start()
 
     def _reset(self):
         self.look = theme.normalize_look(None)

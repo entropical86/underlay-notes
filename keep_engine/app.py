@@ -40,7 +40,7 @@ ICS_EVERY_S = 30 * 60              # a calendar link is fetched at most this oft
 UPDATE_FIRST_MS = 3 * 60 * 1000    # first look for an update, a few minutes after starting
 UPDATE_TICK_MS = 60 * 60 * 1000    # then every hour: is a day gone since the last look?
 BIBLE_TICK_MS = 30_000             # look this often whether it's time for the next Bible story
-BIBLE_W, BIBLE_H = 330, 380        # size of a new Bible story note
+BIBLE_W, BIBLE_H = 390, 460
 QUIET_FAILS = 3        # automatic syncs that may fail in a row before a popup (Outlook starting, busy...)
 CLOSED_SYNC_EVERY_S = 30 * 60   # with Outlook closed, the 5-minute sync starts it only this often
 MAX_ALERTS = 6
@@ -414,6 +414,7 @@ class Controller:
         self.sync_soon_timer.timeout.connect(self.sync_calendar)
         self.backup_timer = QTimer(interval=BACKUP_CHECK_MS)
         self.backup_timer.timeout.connect(self.auto_backup)
+        theme.load_fonts()
         self.bible_timer = QTimer(interval=BIBLE_TICK_MS)
         self.bible_timer.timeout.connect(self.check_bible)
         self.bible_dialog = None
@@ -448,6 +449,7 @@ class Controller:
         setup = self._run_setup() if self._setup_wanted(fresh, moved) else None
         self.cal_source = calendar_source(self.store.settings)
         self.apply_language()
+        new_look = theme.adopt_lamplight(self.store.settings)
         self.store.settings["look"] = theme.normalize_look(self.store.settings.get("look"), self.store.settings)
         for old in ("opacity", "font_size"):
             self.store.settings.pop(old, None)
@@ -456,6 +458,12 @@ class Controller:
                 self._example_notes()
         elif not self.store.notes:
             self._welcome_note()
+        if new_look:
+            self._restyle_story()
+            self.schedule_save()
+            QTimer.singleShot(4500, lambda: self.notify(
+                _("Your notes have a new look: Lamplight. Rather have the old one? Choose Appearance in the tray menu, "
+                  "then 'Put my old look back'.")))
         self._build_tray_menu()
         self.tray.show()
         if setup is not None and setup.calendar in WEB_SOURCES:
@@ -818,7 +826,10 @@ class Controller:
         return [s.availableGeometry().getRect() for s in QGuiApplication.screens()]
 
     def set_look(self, look: dict):
+        was = self.look["theme"]
         self.store.settings["look"] = theme.normalize_look(look)
+        if (was == "lamplight") != (self.look["theme"] == "lamplight"):
+            self._restyle_story()
         for w in self.windows.values():
             w.apply_style()
         self.schedule_save()
@@ -1310,6 +1321,7 @@ class Controller:
             if key in loaded.settings:
                 self.store.settings[key] = loaded.settings[key]
         self.store.settings["look"] = theme.normalize_look(self.store.settings.get("look"), self.store.settings)
+        self.store.settings["lamplight_default"] = True      # keep the look that was in the backup
         self.save_now()
         for n in self.store.notes.values():
             if n.on_desktop:
@@ -1948,8 +1960,9 @@ class Controller:
             n = Note(color=bible.NOTE_COLOR, source_key=bible.SOURCE_KEY,
                      geometry=self._free_slot(BIBLE_W, BIBLE_H))
             self.store.notes[n.id] = n
-        n.title = bible.note_title(story, slot)
-        n.text = bible.note_text(story, slot, day)
+        calm = self.look["theme"] == "lamplight"
+        n.title = bible.note_title(story, slot, calm)
+        n.text = bible.note_text(story, slot, day, calm)
         n.is_checklist, n.checklist = False, []
         n.view_top, n.view_bottom, n.caret = -1, False, -1      # a new story starts at the top
         n.touch()
@@ -1967,6 +1980,36 @@ class Controller:
                    "evening": _("New evening story: {title}")}[slot]
             self.notify(msg.format(title=story.title))
         return n.id
+
+    def story_color(self, note: Note) -> Optional[str]:
+        """Lamplight: the story's light follows the time of day, unless the note got another colour."""
+        if self.look["theme"] != "lamplight" or note.color != bible.NOTE_COLOR or not self.is_bible_note(note.id):
+            return None
+        return bible.LIGHT.get(self.bible_settings()["shown"].rpartition(":")[2])
+
+    def _restyle_story(self):
+        """After switching to or from Lamplight: write today's story the other way. If he changed
+        the text himself, it's left alone."""
+        from datetime import date
+        s = self.bible_settings()
+        n = self.store.notes.get(s["note_id"])
+        day_s, _sep, slot = s["shown"].rpartition(":")
+        if n is None or slot not in bible.SLOTS:
+            return
+        try:
+            day = date.fromisoformat(day_s)
+        except ValueError:
+            return
+        calm = self.look["theme"] == "lamplight"
+        story = bible.pick(day, slot, s["offset"][slot])
+        if n.text != bible.note_text(story, slot, day, not calm):
+            return
+        n.title, n.text = bible.note_title(story, slot, calm), bible.note_text(story, slot, day, calm)
+        n.touch()
+        w = self.windows.get(n.id)
+        if w is not None:
+            w.load_from_note(keep_view=False)
+        self._refresh_library()
 
     def set_bible_enabled(self, on: bool):
         self.set_bible_settings(enabled=bool(on))
