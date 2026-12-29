@@ -176,3 +176,15 @@ def test_updates_in_the_app(tmp_path):
     r = subprocess.run([sys.executable, str(script), root], env=env, capture_output=True, timeout=90)
     out = r.stdout.decode(errors="replace") + r.stderr.decode(errors="replace")
     assert r.returncode == 0 and "ok" in r.stdout.decode(), out[-3000:]
+
+
+def test_restarted_app_does_not_reuse_the_old_temp_folder(monkeypatch, tmp_path):
+    """The installer starts the app again, so it must not pass on this copy's PyInstaller folder."""
+    seen = {}
+    monkeypatch.setenv("_PYI_APPLICATION_HOME_DIR", "C:/Temp/_MEI1")
+    monkeypatch.setenv("_PYI_ARCHIVE_FILE", "UnderlayNotes.exe")
+    monkeypatch.setattr(U.sys, "platform", "win32")
+    monkeypatch.setattr(U.subprocess, "Popen", lambda cmd, **kw: seen.update(kw, cmd=cmd))
+    U.run_installer(tmp_path / "setup.exe")
+    assert not [k for k in seen["env"] if k.startswith("_PYI_")]
+    assert seen["env"]["PYINSTALLER_RESET_ENVIRONMENT"] == "1" and "PATH" in seen["env"]

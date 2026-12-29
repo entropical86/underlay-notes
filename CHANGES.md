@@ -1,5 +1,10 @@
 # What's new
 
+## 2.2.2
+
+- **Fixed**: after an update, or after switching to another calendar, the app could fail to start
+  again with "Unhandled exception in script". It now always starts with a fresh set of files.
+
 ## 2.2.1
 
 - **New look: Lamplight**, now the standard. Your notes switch over once; **Appearance > Put my old
