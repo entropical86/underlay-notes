@@ -87,6 +87,9 @@ Filename: "{app}\{#MyAppExe}"; Description: "{cm:LaunchProgram,{#MyAppName}}"; F
 const
   RunningMutex = 'UnderlayNotesRunning';
 
+function SetEnvironmentVariable(Name, Value: String): Boolean;
+  external 'SetEnvironmentVariableW@kernel32.dll stdcall setuponly';
+
 function AppRunning(): Boolean;
 begin
   Result := CheckForMutexes(RunningMutex);
@@ -109,6 +112,9 @@ end;
 function InitializeSetup(): Boolean;
 begin
   Result := True;
+  { Versions up to 2.2.1 hand us the name of their temporary folder, which is gone once they quit.
+    This makes the app we start at the end unpack its own files instead of looking there. }
+  SetEnvironmentVariable('PYINSTALLER_RESET_ENVIRONMENT', '1');
   if ExpandConstant('{param:UPDATE|0}') = '1' then
     WaitForAppToClose(30);
   while AppRunning() do
