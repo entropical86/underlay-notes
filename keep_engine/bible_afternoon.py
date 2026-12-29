@@ -274,91 +274,211 @@ Mozes kon niet meer. "Ik kan dit volk niet in mijn eentje dragen," zei hij tegen
 Bileam reed op zijn ezelin naar een klus die niet deugde. Drie keer stopte het dier of week het uit, en drie keer sloeg Bileam haar. Toen liet God de ezelin spreken: "Wat heb ik je misdaan? Heb ik ooit eerder zo gedaan?" "Nee," moest Bileam toegeven. Pas toen zag hij wat zij al lang zag: een engel die de weg versperde. Zijn ezelin had zijn leven gered.
 > Gaat er iets tegen je zin? Misschien ziet een ander iets wat jij nog niet ziet.
 
+# Jozef vult de schuren | Genesis 41:46-49, 53-57
+Zeven jaar lang groeide er in Egypte meer graan dan iemand kon tellen. Jozef reisde het hele land door en liet in elke stad schuren vullen. Toen kwamen de magere jaren, en overal was er honger. Jozef deed de schuren open, en er was brood. Uit alle landen kwamen er mensen om graan te kopen, en zo bleven ontzettend veel gezinnen in leven.
+> Wat je op goede dagen opzij legt, kan later iemand redden. Ook een beetje vriendelijkheid.
+
 # Twee tegen tien | Numeri 13:25-14:9
 Twaalf verkenners kwamen terug uit het nieuwe land met een tros druiven die zo groot was dat twee mannen hem moesten dragen. Tien van hen waren bang. "Er wonen reuzen! We voelden ons zo klein als sprinkhanen." Het hele volk begon te klagen. Alleen Jozua en Kaleb zeiden: "Het is een heel goed land. God is met ons, wees niet bang." Ze hadden hetzelfde gezien, maar ze keken met vertrouwen.
 > Je mag de reuzen zien. Vergeet dan ook de druiven niet.
+
+# Jakob rolt de steen weg | Genesis 29:1-12
+Jakob was alleen op reis, ver van huis. Bij een put stonden herders te wachten, want de steen erop was zo groot dat ze hem alleen samen wegrolden. Toen kwam Rachel eraan met haar schapen, en ze bleek familie te zijn. Jakob liep naar de put, rolde de steen in zijn eentje opzij en gaf haar dieren water. Daarna huilde hij van geluk.
+> Als je iemand ziet die je dierbaar is, blijk je sterker dan je dacht.
 
 # Kruiken en fakkels | Rechters 7
 Gideon had tweeëndertigduizend man, maar God vond dat te veel. Wie bang was, mocht naar huis. Daarna bleven er na nog een proef maar driehonderd over. Ze kregen elk een hoorn en een kruik met een fakkel erin. Midden in de nacht bliezen ze op hun hoorn en sloegen ze de kruiken stuk. Overal was plots licht en lawaai. Het grote leger van de vijand sloeg op de vlucht.
 > Je hebt geen overmacht nodig. Een klein groepje met licht kan veel doen.
 
+# Eerst samen eten | Genesis 26:26-31
+Koning Abimelech had Isaak weggestuurd, en zijn herders hadden ruzie gemaakt om het water. Op een dag stond hij plots voor de tent. "We hebben gezien dat God met je is," zei hij. "Zullen we vrede sluiten?" Isaak had hem kunnen wegsturen. Hij maakte een feestmaal klaar, en ze aten en dronken samen. De volgende ochtend namen ze afscheid als vrienden.
+> Een oude ruzie wordt kleiner met een bord eten ertussen.
+
 # Een gelijk deel voor iedereen | 1 Samuel 30:9-10, 21-25
 David en zijn mannen achtervolgden een roversbende. Tweehonderd man waren te moe om verder te gaan en bleven bij de spullen achter. Toen de anderen met de buit terugkwamen, zeiden er een paar: "Zij krijgen niets, ze zijn niet meegegaan." David schudde zijn hoofd. "Wat we hebben, kregen we van God. Wie bij de spullen bleef, krijgt evenveel als wie vocht." Dat werd voortaan de regel.
 > Ook op een dag waarop je te moe bent om mee te gaan, hoor je er helemaal bij.
+
+# De ezel van je vijand | Exodus 23:4-5
+Tussen de grote wetten van Israël staat er een heel praktische. Kom je de verdwaalde ezel tegen van iemand met wie je ruzie hebt? Breng hem terug. En zie je dat zijn ezel onder een te zware last is neergezakt? Loop dan niet door, maar help hem samen met de eigenaar overeind. Zo stonden twee mensen die niet meer met elkaar spraken plots aan hetzelfde touw te trekken.
+> Je hoeft niet eerst alles uit te praten. Samen een ezel optillen is ook een begin.
 
 # Water uit Betlehem | 2 Samuel 23:13-17
 David zat verscholen in een grot en zuchtte: "Kon ik maar eens drinken uit de put van Betlehem." Drie vrienden hoorden het. Ze slopen dwars door het kamp van de vijand, schepten water en brachten het hem. David was er stil van. Hij vond het te kostbaar om zomaar op te drinken. Hij goot het uit als een geschenk voor God, uit eerbied voor wat zijn vrienden gewaagd hadden.
 > Vriendschap luistert ook naar een zucht. Laat iemand weten wat zijn moeite voor jou betekent.
 
+# Het vogelnest | Deuteronomium 22:6-7
+Een van de kleinste regels in de Bijbel gaat over een vogelnest. Vind je onderweg een nest, in een boom of op de grond, en zit de moeder op haar eieren of jongen? Laat de moeder dan vrij. "Dan zal het je goed gaan," staat erbij, "en zul je lang leven." Tussen alle wetten voor koningen en rechters was er plaats voor één vogel.
+> Zorg voor iets kleins is nooit te klein. De vogels weten je te vinden.
+
 # Barzillai brengt bedden | 2 Samuel 17:27-29
 Koning David was op de vlucht voor zijn eigen zoon. Uitgeput kwam hij met zijn mensen in de woestijn aan. Daar stond de oude Barzillai met twee anderen te wachten. Ze hadden bedden bij zich, schalen en kruiken, en ook tarwe, bonen, linzen, honing en kaas. "Jullie zullen wel honger en dorst hebben, en moe zijn," zeiden ze. Ze hielden geen toespraak. Ze dekten de tafel.
 > Op een zware dag zijn een bed en een bord eten soms de beste preek.
+
+# Boaz houdt woord | Ruth 4:1-12
+Boaz had Ruth beloofd dat hij voor haar zou zorgen, en hij liet er geen gras over groeien. Diezelfde ochtend ging hij bij de stadspoort zitten, riep tien oudsten bij elkaar en regelde alles eerlijk en open. Er hoorde een oud gebruik bij: de ander trok zijn sandaal uit en gaf die aan hem, als bewijs. De hele poort zegende Boaz en Ruth.
+> Een belofte die je vandaag nog nakomt, is een van de mooiste cadeaus.
 
 # De koningin met de moeilijke vragen | 1 Koningen 10:1-9
 De koningin van Seba had veel gehoord over de wijsheid van Salomo, maar ze wilde het zelf nagaan. Ze maakte een verre reis, met kamelen vol specerijen en goud, en met een hoofd vol lastige vragen. Ze vroeg hem alles wat haar bezighield. Salomo nam er de tijd voor en gaf overal antwoord op. "Ik geloofde het niet tot ik het zag," zei ze. "En ze hadden me nog niet eens de helft verteld!"
 > Nieuwsgierigheid is een gave. Goede vragen zijn een lange reis waard.
 
+# Hout uit de Libanon | 1 Koningen 5:15-26
+Salomo wilde een tempel bouwen, maar zijn mensen waren geen houthakkers. Koning Chiram van Tyrus had de beste ceders en de beste vakmannen. Salomo stuurde een brief: "Niemand kan zo goed hout hakken als jullie. Zullen we samenwerken?" Chiram was er heel blij mee. Hij liet de stammen als vlotten over zee komen, en Salomo gaf hem tarwe en olijfolie. Er was vrede tussen hen.
+> Zeg eens tegen iemand: "Jij kunt dit beter dan ik, help je mee?" Dat maakt twee mensen blij.
+
 # Twintig broden | 2 Koningen 4:42-44
 Er was hongersnood in het land. Een man bracht de profeet Elisa twintig gerstebroden, vers van de eerste oogst. "Geef ze aan de mensen," zei Elisa. Zijn knecht keek naar de groep en telde. "Hoe kan ik hiermee honderd man te eten geven?" "Deel maar uit," zei Elisa. "God zegt dat er zelfs over zal blijven." Iedereen at, en er was brood over.
 > Begin met uitdelen wat er is. Het reikt vaak verder dan je berekend had.
+
+# Honderd man in een grot | 1 Koningen 18:3-4
+Obadja werkte aan het hof van een koningin die de profeten van God wilde laten ombrengen. Hij had zijn mond kunnen houden. In het geheim nam hij honderd profeten mee en verstopte hen, vijftig in de ene grot en vijftig in de andere. En dan begon het gewone werk: elke dag bracht hij hun brood en water, midden in een droge tijd.
+> Veel heldenwerk ziet eruit als boodschappen doen. Iemand leeft ervan.
 
 # Een feestmaal voor de vijand | 2 Koningen 6:18-23
 Soldaten waren op pad gestuurd om de profeet Elisa gevangen te nemen. In plaats daarvan stonden ze plots zelf midden in de hoofdstad van Israël, omsingeld. "Zal ik ze doden?" vroeg de koning. "Nee," zei Elisa, "geef ze brood en water en laat ze naar huis gaan." De koning richtte een groot feestmaal aan. De soldaten aten, dronken en vertrokken. De rovers uit hun land kwamen niet meer terug.
 > Een gedekte tafel kan een ruzie stoppen die met kracht nooit zou eindigen.
 
+# Een boek onder het stof | 2 Koningen 22:8-20
+Tijdens de herstelling van de tempel vond de priester een oude boekrol die iedereen vergeten was. Koning Josia liet hem voorlezen en schrok: wat waren ze veel kwijtgeraakt! Hij stuurde zijn mannen naar Hulda, een wijze vrouw in de stad. Zij was eerlijk, en ze had ook goed nieuws voor de koning: "God heeft gezien dat je hart zacht is. Hij heeft naar je geluisterd."
+> Soms ligt er iets waardevols onder het stof. Een zacht hart herkent het.
+
 # Lompen onder de oksels | Jeremia 38:7-13
 De profeet Jeremia was in een diepe put gegooid en zakte weg in de modder. Ebed-Melech, een Ethiopiër aan het hof, hoorde ervan en liep recht naar de koning. "Dit is slecht," zei hij, "hij gaat daar dood." Hij mocht hem redden. Ebed-Melech nam touwen, maar ook oude lappen. "Leg die onder je oksels," riep hij naar beneden, "dan snijden de touwen niet." Zo trokken ze hem omhoog.
 > Moed redt, en zachtheid denkt aan de lappen. Samen zijn ze goud waard.
+
+# De kist met het gat | 2 Koningen 12:10-16
+De tempel was aan herstelling toe, maar er kwam niets van. Toen nam de priester Jojada een kist, boorde een gat in het deksel en zette ze naast het altaar. Iedereen die binnenkwam, deed er iets in. Al snel was er genoeg voor de timmerlieden, metselaars en steenhouwers. Niemand vroeg de opzichters om een afrekening, want ze waren eerlijk en iedereen wist het.
+> Veel kleine beetjes en een paar eerlijke mensen: daarmee herstel je een heel huis.
 
 # Ieder een stukje muur | Nehemia 3
 De muur rond Jeruzalem lag in puin. Nehemia verdeelde het werk, en de Bijbel somt trouw op wie er meedeed. Priesters bouwden naast goudsmeden. Een parfummaker herstelde een stuk, en Sallum werkte samen met zijn dochters. Velen bouwden gewoon het deel vlak voor hun eigen huis. Niemand deed alles. Maar stuk aan stuk groeide er een muur rond de hele stad.
 > Jij hoeft alleen jouw stukje te doen. Naast je is er ook iemand bezig.
 
+# Tante Joseba | 2 Koningen 11:1-3
+Het was een gevaarlijke tijd aan het hof, en het leven van de kleine prins Joas hing aan een draadje. Zijn tante Joseba bedacht zich geen moment. Ze nam de baby met zijn verzorgster mee en verborg hem. Zes jaar lang groeide hij stilletjes op in de tempel, veilig tussen de priesters. Toen hij zeven was, werd hij koning, en de stad vierde feest.
+> Een dappere tante veranderde de geschiedenis. Zorgen voor één kind is groot werk.
+
 # De sterke vrouw | Spreuken 31:10-31
 Het boek Spreuken eindigt met een lofzang op een vrouw. Ze werkt met wol en vlas, koopt een akker en plant er een wijngaard. Ze zorgt voor haar gezin en opent haar handen voor wie arm is. Ze lacht de dag van morgen toe. Wat ze zegt is wijs en vriendelijk. "Geef haar de eer die ze verdient," besluit het lied, "en laat haar werk haar prijzen."
 > Is er iemand wiens dagelijkse zorg je gewoon bent gaan vinden? Zeg vandaag eens dank je wel.
+
+# Kleren, schoenen en een ezel | 2 Kronieken 28:8-15
+Na een oorlog brachten soldaten duizenden gevangenen mee, vrouwen en kinderen uit hun eigen broedervolk. De profeet Oded liep hen tegemoet. "Dit kan niet," zei hij, "breng hen terug." En er gebeurde iets moois. De soldaten luisterden. De mensen kregen kleren, sandalen, eten en drinken, en hun wonden werden verzorgd. Wie niet kon lopen, mocht op een ezel. Zo gingen ze naar huis.
+> Eén stem die "stop" durft te zeggen, kan een hele stoet laten omkeren.
 
 # Twee is beter dan één | Prediker 4:9-12
 De Prediker had veel gezien in zijn leven en vond veel dingen lucht en leegte. Maar over vriendschap was hij beslist. "Twee zijn beter af dan één. Als de ene valt, helpt de andere hem overeind. Als het koud is, houden ze elkaar warm. Eén alleen kan worden overweldigd, maar met twee houd je stand. En een touw van drie strengen breekt niet snel."
 > Vandaag kun jij de hand zijn die iemand overeind helpt, of er zelf een vastpakken.
 
+# Iedereen mag mee-eten | 2 Kronieken 30
+Koning Hizkia wilde na jaren weer het grote Paasfeest vieren. Hij stuurde boden door het hele land, ook naar streken waar men hen uitlachte. Toch kwamen er mensen van ver. Niet iedereen kende de regels nog, en velen aten zonder zich goed voorbereid te hebben. Hizkia bad: "Heer, u bent goed, vergeef iedereen die u oprecht zoekt." Ze vierden zo'n fijn feest dat ze er zeven dagen aan toevoegden.
+> Je mag aan tafel komen, ook als je de regels vergeten bent.
+
 # De knechten en het geld | Matteüs 25:14-23
 Een man ging op reis en vertrouwde zijn geld toe aan zijn knechten, elk naar wat hij aankon. De een kreeg vijf talenten, een ander twee. Ze gingen er meteen mee aan de slag en verdubbelden het. Toen de heer terugkwam, kregen ze allebei precies dezelfde woorden te horen, wie met vijf begon en wie met twee: "Goed gedaan! Kom binnen en vier feest met mij."
 > Je hoeft niet te kijken naar wat een ander kreeg. Doe iets moois met wat jij hebt.
+
+# Water door de rots | 2 Koningen 20:20; 2 Kronieken 32:30
+Koning Hizkia wist dat zijn stad belegerd kon worden, en de bron lag buiten de muren. Hij liet een tunnel hakken, honderden meters lang, dwars door de rots. Er is een oude inscriptie teruggevonden die vertelt hoe het ging. Twee ploegen begonnen elk aan een kant, tot ze elkaars stemmen hoorden. Toen brak de laatste wand, en het water stroomde de stad in.
+> Hak rustig door aan jouw kant. Misschien is er aan de andere kant ook iemand bezig.
 
 # Je hebt het voor mij gedaan | Matteüs 25:31-40
 Jezus vertelde over een koning die tegen de mensen zei: "Ik had honger en jullie gaven mij te eten. Ik was een vreemdeling en jullie namen mij op. Ik was ziek en jullie zochten mij op." De mensen keken elkaar verbaasd aan. "Wanneer hebben we dat dan gedaan?" De koning antwoordde: "Alles wat je deed voor een van de minsten, heb je voor mij gedaan."
 > De kleine dingen waar je zelf niet meer aan denkt, zijn niet vergeten.
 
+# De schatten gaan terug | Ezra 1
+Zeventig jaar lang stonden de gouden en zilveren schalen van de tempel in een vreemd land. Toen kwam koning Cyrus van Perzië aan de macht. "Wie wil, mag naar huis om de tempel te herbouwen," liet hij omroepen. Hij haalde de schalen zelf tevoorschijn en liet ze tellen: vijfduizend vierhonderd stuks. Buren gaven zilver, goud en lastdieren mee voor de reis.
+> Soms komt hulp uit een hoek waar je ze niet verwacht. Neem ze gerust aan.
+
 # Hoe vaak moet ik vergeven? | Matteüs 18:21-22
 Petrus had er goed over nagedacht. "Heer, hoe vaak moet ik iemand vergeven? Zeven keer?" Dat vond hij zelf al heel gul. Jezus antwoordde: "Geen zeven keer, maar zeventig keer zeven." Petrus begon misschien te rekenen, maar dat was juist de bedoeling niet. Wie zo vaak vergeeft, raakt vanzelf de tel kwijt.
 > Vergeven mag tijd kosten. Elke keer dat het lukt, wordt je eigen hart ook lichter.
+
+# De schulden worden geschrapt | Nehemia 5:1-13
+Terwijl de muur van Jeruzalem groeide, kwamen arme gezinnen hun nood klagen. Ze hadden hun akkers moeten verpanden om te eten, en hun eigen volksgenoten verdienden eraan. Nehemia werd kwaad, dacht goed na en riep iedereen samen. "Geef hun akkers, wijngaarden en huizen terug, vandaag nog," zei hij. Het bleef even stil. Toen zeiden ze: "We doen het." En ze deden het.
+> Boosheid die eerst nadenkt en dan spreekt, kan iets rechtzetten.
 
 # De vrouw die weer rechtop stond | Lucas 13:10-17
 Achttien jaar lang liep ze krom. Ze zag vooral de grond en de voeten van andere mensen. Op een sabbat was ze in de synagoge, en Jezus merkte haar op. Hij riep haar bij zich, legde zijn handen op haar en zei: "Je bent vrij." Meteen kon ze rechtop staan. Ze keek mensen weer in de ogen en dankte God. Toen iemand klaagde over de regels, kwam Jezus voor haar op.
 > Zie wie er gebogen gaat. Een vriendelijk woord kan iemand al een beetje rechter doen staan.
 
+# Kijk naar de mier | Spreuken 6:6-8
+De wijze Salomo had een bijzondere leraar in de aanbieding: "Ga eens naar de mier kijken en leer van haar." Ze heeft geen baas en geen opzichter. Toch legt ze in de zomer haar voorraad aan, korrel na korrel. Ze begint niet aan de hele berg. Ze neemt wat ze dragen kan, brengt het thuis en komt terug voor het volgende.
+> Eén korrel per keer is snel genoeg. Welke draag jij deze middag?
+
 # Effata, ga open | Marcus 7:31-37
 Ze brachten een man bij Jezus die doof was en bijna niet kon praten. Jezus nam hem apart, weg van de drukte. Hij raakte zijn oren en zijn tong aan, zodat de man kon voelen wat er gebeurde. Toen keek hij op naar de hemel, zuchtte en zei: "Effata." Dat betekent: ga open. De man hoorde geluid, en de woorden kwamen vanzelf.
 > Jezus sprak de taal die deze man kon verstaan. Neem ook jij even de tijd voor één mens.
+
+# Gouden appels | Spreuken 25:11
+"Een goed woord op het juiste moment," schreef Salomo, "is als gouden appels op een zilveren schaal." Hij kende de kracht van woorden. Hij had gezien hoe een zacht antwoord woede deed zakken, en hoe een vriendelijke zin iemand weer rechtop liet lopen. Zo'n woord kost niets, en toch bewaren mensen het soms jarenlang.
+> Denk aan iemand die vandaag een gouden appel kan gebruiken. Stuur hem maar.
 
 # Simon draagt mee | Marcus 15:21
 Simon uit Cyrene kwam net van het land en liep toevallig voorbij. Op straat ging Jezus gebukt onder een zwaar kruis. De soldaten grepen Simon vast: hij moest het dragen. Hij had er niet om gevraagd. Toch liep hij dat stuk mee en nam hij het gewicht over. Marcus noemt ook de namen van zijn zonen, Alexander en Rufus, alsof zijn lezers hen goed kenden.
 > Een eind meelopen met iemand die het zwaar heeft, wordt nooit vergeten.
 
+# Brood op het water | Prediker 11:1-6
+"Gooi je brood uit over het water," schreef Prediker, "en je vindt het later terug." Hij wist ook dat niemand alles kan voorspellen. Wie altijd op de wind let, komt nooit aan zaaien toe, en wie naar de wolken blijft kijken, zal niet oogsten. "Zaai dus in de ochtend, en laat ook 's avonds je hand niet rusten. Je weet niet wat er zal lukken. Misschien wel allebei!"
+> Het perfecte moment laat vaak op zich wachten. Strooi vandaag al iets uit.
+
 # De neef van Paulus | Handelingen 23:12-24
 Paulus zat gevangen, en meer dan veertig mannen hadden gezworen hem te doden. Zijn neefje ving het plan op. De jongen ging naar de kazerne en vertelde het aan zijn oom. Paulus liet hem naar de commandant brengen. Die nam hem bij de hand, ging met hem apart staan en luisterde. Dezelfde nacht werd Paulus met een grote groep soldaten in veiligheid gebracht.
 > Zijn naam kennen we niet, zijn moed wel. Wat jij opmerkt en durft te zeggen, kan het verschil maken.
+
+# Een tuin met genoeg water | Jesaja 58:6-12
+De mensen vroegen zich af waarom hun mooie gebeden zo weinig leken te doen. Jesaja gaf hun Gods antwoord: "Deel je brood met wie honger heeft. Geef onderdak aan wie geen huis heeft. Dan breekt je licht door als de dageraad. Je zult zijn als een tuin die genoeg water krijgt, als een bron die nooit opdroogt."
+> Wie een ander water geeft, wordt er zelf ook groener van.
 
 # Zeven mensen voor het eten | Handelingen 6:1-7
 De eerste gemeente groeide snel, en er liep iets mis. Bij het uitdelen van het eten werden sommige weduwen vergeten, vooral wie Grieks sprak. De apostelen luisterden naar de klacht. Ze lieten zeven betrouwbare mensen kiezen om het beter te regelen, onder wie Stefanus en Filippus. Hun taak was eerlijk eten verdelen, en ze kregen er een plechtige zegen voor.
 > Een klacht ernstig nemen is ook liefde. En praktisch werk verdient een zegen.
 
+# De zoon die toch ging | Matteüs 21:28-31
+Een vader vroeg zijn oudste zoon om in de wijngaard te gaan werken. "Geen zin," zei de jongen. Later kreeg hij spijt en ging hij toch. De andere zoon zei beleefd: "Ja, vader," maar hij kwam niet opdagen. "Wie van de twee deed wat zijn vader wilde?" vroeg Jezus. Iedereen wist het antwoord. Een stroef begin was voor de eerste zoon geen reden om thuis te blijven.
+> Je mag van gedachten veranderen. Een late ja is ook een echte ja.
+
 # Eén lichaam | 1 Korintiërs 12:12-26
 In Korinte vonden sommigen zichzelf belangrijker dan anderen. Paulus schreef hun een grappige vergelijking. "Stel dat de voet zegt: ik ben geen hand, dus ik hoor er niet bij. Of dat het hele lichaam oog was, waarmee zou je dan horen? Het oog kan niet tegen de hand zeggen dat het haar niet nodig heeft. Als één deel pijn heeft, lijden ze allemaal mee. Krijgt één deel eer, dan zijn ze allemaal blij."
 > Er is een plek die precies bij jou past, en zonder jou mist het geheel iets.
 
+# Het feest gaat door | Lucas 14:15-24
+Een man had een groot feestmaal klaar, maar de gasten zegden één voor één af. De ene had een akker gekocht, de andere ossen, een derde was net getrouwd. De gastheer liet het eten niet koud worden. "Ga de straat op," zei hij tegen zijn knecht, "en breng iedereen mee die arm is of slecht te been." Toen er nog plaats was, zei hij: "Ga verder zoeken, mijn huis moet vol!"
+> Er staat ook voor jou een stoel klaar. De gastheer rekent op je.
+
 # Onesimus mag terug | Filemon 1:8-20
 Onesimus was een slaaf die bij zijn meester Filemon was weggelopen. In de stad waar Paulus gevangenzat, werden ze vrienden. Paulus stuurde hem terug met een brief op zak. "Ontvang hem zoals je mij zou ontvangen," schreef hij, "als een geliefde broer, en niet meer als slaaf. En als hij je iets schuldig is, zet het dan op mijn rekening."
 > Wat een geschenk als iemand voor je instaat. Voor wie zou jij een goed woord kunnen doen?
+
+# Nog een jaartje | Lucas 13:6-9
+Een man had een vijgenboom, en al drie jaar hing er geen enkele vijg aan. "Hak hem maar om," zei hij tegen de tuinman. Die keek naar de boom en schudde zijn hoofd. "Laat hem nog een jaar staan. Ik zal de grond eromheen losmaken en er mest bij doen. Misschien draagt hij volgend jaar vrucht." Jezus vertelde het graag, want zo geduldig is God.
+> Er staat iemand met een schop aan jouw kant. Je krijgt tijd om te groeien.
+
+# Twee aan twee | Lucas 10:1-9, 17-20
+Jezus koos tweeënzeventig mensen uit en stuurde hen op pad, telkens met twee. Ze mochten geen beurs meenemen en geen reservesandalen. "Zeg bij elk huis eerst: vrede voor dit huis," zei hij. Een tijd later kwamen ze stralend terug, vol verhalen over wat er allemaal gelukt was. "Wees vooral blij," zei Jezus, "dat jullie namen in de hemel staan opgeschreven."
+> Met twee loopt een spannende weg lichter. En jouw naam is gekend.
+
+# Eerst nog wazig | Marcus 8:22-26
+In Betsaïda brachten mensen een blinde man bij Jezus. Hij nam hem bij de hand, liep met hem het dorp uit en legde zijn handen op. "Zie je iets?" vroeg hij. De man knipperde. "Ik zie mensen, maar het lijken wel bomen die rondlopen." Jezus legde nog eens zijn handen op zijn ogen. Toen zag de man alles scherp, tot in de verte.
+> Beter worden gaat soms in stappen. Wazig is al veel meer dan donker.
+
+# Help mij met mijn twijfel | Marcus 9:14-29
+Een vader bracht zijn zieke zoon bij Jezus. Zoveel mensen hadden al geprobeerd te helpen, en niets had gewerkt. "Als u iets kunt doen, help ons dan," zei hij. "Alles is mogelijk voor wie gelooft," zei Jezus. Toen riep de vader het eerlijkste gebed dat er bestaat: "Ik geloof! Help mij met mijn ongeloof." Het was genoeg. Jezus nam de jongen bij de hand, en hij stond op.
+> Geloof en twijfel mogen in dezelfde zin staan. Ook dat gebed wordt gehoord.
+
+# Ze deed wat ze kon | Marcus 14:3-9
+Jezus zat aan tafel in Betanië toen er een vrouw binnenkwam met een kruikje kostbare olie. Ze brak het open en goot alles uit over zijn hoofd. De anderen begonnen te mopperen over de verspilling. "Laat haar met rust," zei Jezus. "Ze heeft iets moois voor mij gedaan. Ze deed wat ze kon. Overal ter wereld zal men over haar vertellen."
+> Doen wat je kunt, met heel je hart, is meer dan genoeg.
+
+# De tentenmakers | Handelingen 18:1-4
+Paulus kwam alleen aan in de grote stad Korinte. Daar ontmoette hij Aquila en Priscilla, een echtpaar dat uit Rome had moeten vertrekken. Ze bleken hetzelfde beroep te hebben: tenten maken. Paulus trok bij hen in. Overdag werkten ze samen met naald en stevig doek, en op de rustdag vertelde hij over Jezus. Uit dat atelier groeide een vriendschap voor het leven.
+> Samen met je handen bezig zijn is een goede plek om vrienden te maken.
+
+# Priscilla neemt Apollos mee naar huis | Handelingen 18:24-28
+Apollos kon prachtig spreken en wist veel, maar hij kende nog niet het hele verhaal. Priscilla en Aquila zaten te luisteren en merkten het. Ze zetten hem niet voor schut in het openbaar. Ze namen hem mee naar huis en legden het hem daar rustig uit. Apollos luisterde graag. Daarna reisde hij verder en was hij voor velen een grote steun.
+> Goede raad smaakt het best aan de keukentafel. Geef hem zacht, en neem hem ook zo aan.
+
+# Ieder wat hij kon missen | Handelingen 11:27-30
+In Antiochië hoorden de christenen dat er een hongersnood aankwam. Ze dachten meteen aan de mensen in Judea, die ze meestal nog nooit gezien hadden. Er kwam geen vast bedrag en geen lijst. Ieder gaf wat hij kon missen, en Barnabas en Saulus brachten het geld zelf weg. Daar, in die stad, kregen de leerlingen voor het eerst de naam "christenen".
+> Geef wat je kunt missen, al is het een uurtje of een glimlach. Samen wordt het veel.
 """

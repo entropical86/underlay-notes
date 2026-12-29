@@ -134,8 +134,9 @@ def slot_key(day: date, slot: str) -> str:
     return f"{day.isoformat()}:{slot}"
 
 
-# The day the newest stories came in, and their place in each list. Counting from here means an
-# update starts with stories nobody has seen yet, instead of jumping to a random old one.
+# A fixed day and the place in each list that belongs to it. Leave these alone when adding stories:
+# put new ones after the place the list has reached by then, so nobody's story jumps or comes back
+# early. (2.1.3 did that from place 68, 30 Dec 2026: new and not yet shown stories take turns.)
 NEW_FROM = date(2026, 12, 22)
 NEW_INDEX = 60
 
