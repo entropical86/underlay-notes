@@ -759,6 +759,8 @@ class Controller:
         self.quit_app()
         if lock is not None:
             lock.unlock()
+        # the new copy must unpack its own files, not use this one's folder (see updater.fresh_start_env)
+        os.environ["PYINSTALLER_RESET_ENVIRONMENT"] = "1"
         QProcess.startDetached(prog, args)
 
     def _tray_activated(self, reason):

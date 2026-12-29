@@ -252,13 +252,24 @@ def download(rel: Release, progress: Optional[Callable[[int, int], bool]] = None
     return final
 
 
+def fresh_start_env() -> dict:
+    """The environment for a program that may start this app again.
+
+    The exe unpacks itself in a temporary folder and names that folder in _PYI_* variables. A new copy
+    that inherits them uses the old folder, which is deleted as the old copy quits ("No such file or
+    directory: ...\\_MEI...\\base_library.zip"). This makes the new copy unpack its own."""
+    env = {k: v for k, v in os.environ.items() if not k.upper().startswith("_PYI_")}
+    env["PYINSTALLER_RESET_ENVIRONMENT"] = "1"
+    return env
+
+
 def run_installer(path: Path) -> None:
     """Start the installer quietly. It waits for the app to quit, updates it, and starts it again."""
     if sys.platform != "win32":
         raise UpdateError("Windows only")
     flags = 0x00000008 | 0x00000200     # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP
     subprocess.Popen([str(path), "/SILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/UPDATE=1"],
-                     creationflags=flags, close_fds=True)
+                     creationflags=flags, close_fds=True, env=fresh_start_env())
 
 
 # ------------------------------------------------------------------ the running app's "I'm here" sign
