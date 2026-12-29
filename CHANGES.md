@@ -1,5 +1,12 @@
 # What's new
 
+## 2.1.3
+
+- **90 more Bible stories**: 30 for the morning, the afternoon and the evening, so 360 in all and
+  four months without a repeat. They take turns with the stories you haven't had yet.
+- `build.bat` keeps its temporary files outside the project folder, so Google Drive can no longer
+  lock them and stop the build.
+
 ## 2.1.2
 
 - **90 new Bible stories**: 30 more for the morning, the afternoon and the evening, so 270 in all

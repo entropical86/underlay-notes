@@ -67,7 +67,8 @@ if not exist client_google.json echo Note: no client_google.json here, so Google
 if not exist client_microsoft.txt echo Note: no client_microsoft.txt here, so Microsoft sign-in is not available.
 
 echo Building the exe ...
-python -m PyInstaller --clean %PYI_OPTS% %PYI_DATA% --name UnderlayNotes run.py || goto fail
+REM temporary build files go to %TEMP%: Google Drive or OneDrive can lock them in a synced folder
+python -m PyInstaller --clean --workpath "%TEMP%\UnderlayNotes-build" %PYI_OPTS% %PYI_DATA% --name UnderlayNotes run.py || goto fail
 
 for /f "delims=" %%v in ('python -c "import keep_engine; print(keep_engine.__version__)"') do set APPVER=%%v
 
