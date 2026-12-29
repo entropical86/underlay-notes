@@ -336,6 +336,12 @@ NL = {
     "Note colour shows as": "Notitiekleur tonen als",
     "Tinted background": "Gekleurde achtergrond",
     "Stripe on the left": "Streep links",
+    "Your notes have a new look: Lamplight. Rather have the old one? Choose Appearance in the tray menu, then 'Put my old look back'.":
+        "Je notities hebben een nieuwe look: Lamplicht. Liever de oude? Kies Uiterlijk in het menu van het icoontje naast de klok en dan 'Mijn oude look terugzetten'.",
+    'Put my old look back':
+        'Mijn oude look terugzetten',
+    "Lamplight": "Lamplicht",
+    "{done} of {n}": "{done} van {n}",
     "Dot in the title bar": "Bolletje in de titelbalk",
     "Not shown": "Niet tonen",
     "Picking a style loads its recommended settings. Everything below stays adjustable.":

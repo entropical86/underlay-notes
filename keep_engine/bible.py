@@ -22,6 +22,8 @@ from . import bible_afternoon, bible_evening, bible_morning
 SLOTS = ("morning", "afternoon", "evening")
 DEFAULT_TIMES = {"morning": "08:00", "afternoon": "13:00", "evening": "19:00"}
 NOTE_COLOR = "BLUE"
+# Lamplight: warm in the morning, fresh in the afternoon, amber in the evening
+LIGHT = {"morning": "YELLOW", "afternoon": "TEAL", "evening": "ORANGE"}
 SOURCE_KEY = "bible:daily"
 
 ICON = {"morning": "☀️", "afternoon": "🌤️", "evening": "🌙"}
@@ -150,11 +152,25 @@ def dutch_date(day: date) -> str:
     return f"{DAYS_NL[day.weekday()]} {day.day} {MONTHS_NL[day.month - 1]}"
 
 
-def note_title(story: Story, slot: str) -> str:
+# In Lamplight the story note has no emoji: the note itself shows what is what (see is_calm).
+def _caption(slot: str, day: date) -> str:
+    return f"{SLOT_NL[slot].capitalize()}, {day.day} {MONTHS_NL[day.month - 1]}"
+
+
+def is_calm(text: str) -> bool:
+    """Is this a story written for Lamplight?"""
+    return re.match(r"(Ochtend|Middag|Avond)verhaal, \d+ \w+\n\n", text) is not None
+
+
+def note_title(story: Story, slot: str, calm: bool = False) -> str:
+    if calm:
+        return story.title
     return f"{ICON[slot]} {story.title}"
 
 
-def note_text(story: Story, slot: str, day: date) -> str:
+def note_text(story: Story, slot: str, day: date, calm: bool = False) -> str:
+    if calm:
+        return "\n\n".join(x for x in (_caption(slot, day), story.text, story.thought, story.ref) if x)
     parts = [f"{GREETING[slot]}! Je {SLOT_NL[slot]} voor {dutch_date(day)}.", story.text]
     if story.thought:
         parts.append(f"✨ {story.thought}")

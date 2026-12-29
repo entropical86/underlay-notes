@@ -3,14 +3,16 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING, Callable
 
-from PySide6.QtCore import QEvent, QPoint, QRect, QRectF, QSize, Qt, QTimer, Signal
-from PySide6.QtGui import QColor, QIcon, QPainter, QPixmap, QTextCursor
+from PySide6.QtCore import QEvent, QPoint, QPointF, QRect, QRectF, QSize, Qt, QTimer, Signal
+from PySide6.QtGui import (
+    QColor, QFont, QIcon, QPainter, QPen, QPixmap, QSyntaxHighlighter, QTextCharFormat, QTextCursor,
+)
 from PySide6.QtWidgets import (
     QApplication, QCheckBox, QFrame, QGraphicsDropShadowEffect, QGridLayout, QHBoxLayout, QLabel, QLineEdit, QMenu,
     QPlainTextEdit, QScrollArea, QSizeGrip, QStackedWidget, QToolButton, QVBoxLayout, QWidget, QWidgetAction,
 )
 
-from . import reminders, snapping, theme, winlayer
+from . import bible, reminders, snapping, theme, winlayer
 from .note_search import FindBar
 from .i18n import _
 from .model import COLOR_LABELS, COLORS, ChecklistItem, Note
@@ -23,12 +25,37 @@ MIN_W, MIN_H = 170, 120
 EXTRA_BUTTONS_MIN_W = 230      # narrower notes show only + and ⋯ in the top bar
 
 
-def color_icon(name: str, size: int = 14) -> QIcon:
+def line_icon(kind: str, color: QColor) -> QIcon:
+    """Thin drawn icons for Lamplight: clock, plus, more, tick."""
+    pm = QPixmap(48, 48)
+    pm.setDevicePixelRatio(3)
+    pm.fill(Qt.transparent)
+    p = QPainter(pm)
+    p.setRenderHint(QPainter.Antialiasing)
+    p.setPen(QPen(color, 1.4, Qt.SolidLine, Qt.RoundCap, Qt.RoundJoin))
+    if kind == "clock":
+        p.drawEllipse(QRectF(2.2, 2.2, 11.6, 11.6))
+        p.drawPolyline([QPointF(8, 4.8), QPointF(8, 8.2), QPointF(10.2, 9.5)])
+    elif kind == "plus":
+        p.drawLine(QPointF(8, 3), QPointF(8, 13))
+        p.drawLine(QPointF(3, 8), QPointF(13, 8))
+    elif kind == "tick":
+        p.drawPolyline([QPointF(3, 8.4), QPointF(6.4, 11.8), QPointF(13, 4.6)])
+    else:
+        p.setPen(Qt.NoPen)
+        p.setBrush(color)
+        for x in (3, 8, 13):
+            p.drawEllipse(QPointF(x, 8), 1.3, 1.3)
+    p.end()
+    return QIcon(pm)
+
+
+def color_icon(name: str, size: int = 14, lamp: bool = False) -> QIcon:
     pm = QPixmap(size, size)
     pm.fill(Qt.transparent)
     p = QPainter(pm)
     p.setRenderHint(QPainter.Antialiasing)
-    p.setBrush(QColor(COLORS[name][0]))
+    p.setBrush(QColor(theme.LAMP[name] if lamp else COLORS[name][0]))
     p.setPen(QColor(0, 0, 0, 70))
     p.drawEllipse(1, 1, size - 2, size - 2)
     p.end()
@@ -139,14 +166,83 @@ class _Grip(QSizeGrip):
             e.accept()
 
 
+class _TickBox(QCheckBox):
+    """The normal checkbox, or a round tick in Lamplight."""
+
+    def __init__(self, win: "NoteWindow | None" = None):
+        super().__init__()
+        self.win = win
+
+    def paintEvent(self, e):
+        pal = self.win.pal if self.win is not None else None
+        if pal is None or not pal.lamp:
+            return super().paintEvent(e)
+        p = QPainter(self)
+        theme.paint_tick(p, QRectF(0, (self.height() - 18) / 2, 18, 18), pal, self.isChecked())
+        p.end()
+
+
+class _Progress(QWidget):
+    """Lamplight: a thin line above a checklist that fills up as items are ticked."""
+
+    def __init__(self, win: "NoteWindow"):
+        super().__init__(win)
+        self.win = win
+        self.part = 0.0
+        self.setFixedHeight(12)
+        self.hide()
+
+    def paintEvent(self, e):
+        if self.win.pal is None:
+            return
+        p = QPainter(self)
+        theme.paint_progress(p, QRectF(18, 2, max(0, self.width() - 36), 3), self.win.pal, self.part)
+        p.end()
+
+
+class _StoryFormat(QSyntaxHighlighter):
+    """Lamplight sets a Bible story like a page: small caption and reference, a clear closing thought.
+    Only how it looks; the note's text stays plain text."""
+
+    def __init__(self, doc):
+        super().__init__(doc)
+        self.style: tuple | None = None        # (text size, caption colour, thought colour)
+
+    def set_style(self, style: tuple | None):
+        if style != self.style:
+            self.style = style
+            self.rehighlight()
+
+    def highlightBlock(self, text: str):
+        if self.style is None or not text.strip():
+            return
+        size, quiet, warm = self.style
+        after, b = 0, self.currentBlock().next()
+        while b.isValid() and after < 2:
+            after += bool(b.text().strip())
+            b = b.next()
+        f = QTextCharFormat()
+        if self.currentBlock().blockNumber() == 0 or after == 0:
+            f.setForeground(quiet)
+            f.setFontPointSize(max(7, size - 1.5))
+        elif after == 1:
+            f.setForeground(warm)
+            f.setFontPointSize(size + 1)
+            f.setFontWeight(QFont.Bold)
+        else:
+            return
+        self.setFormat(0, len(text), f)
+
+
 class _ChecklistRow(QWidget):
-    def __init__(self, item: ChecklistItem, on_change: Callable, on_enter: Callable, on_delete: Callable):
+    def __init__(self, item: ChecklistItem, on_change: Callable, on_enter: Callable, on_delete: Callable,
+                 win: "NoteWindow | None" = None):
         super().__init__()
         self.item = item
         lay = QHBoxLayout(self)
         lay.setContentsMargins(0, 0, 0, 0)
         lay.setSpacing(4)
-        self.box = QCheckBox()
+        self.box = _TickBox(win)
         self.box.setChecked(item.checked)
         self.box.setFocusPolicy(Qt.NoFocus)
         self.edit = QLineEdit(item.text)
@@ -246,7 +342,11 @@ class NoteWindow(QWidget):
         self.remind_btn = _tool_button("⏰", _("Remind me…"))
         self.add_btn = _tool_button("+", _("New note"))
         self.menu_btn = _tool_button("⋯", _("Note menu"))
+        self.count_lbl = QLabel()                  # Lamplight: "2 of 5", where the buttons appear
+        self.count_lbl.setObjectName("count")
+        self.count_lbl.hide()
         h.addWidget(self.title_edit, 1)
+        h.addWidget(self.count_lbl)
         h.addWidget(self.color_btn)
         h.addWidget(self.remind_btn)
         h.addWidget(self.add_btn)
@@ -281,12 +381,16 @@ class NoteWindow(QWidget):
         self.images_lay.setSpacing(6)
         lay.addWidget(self.images_row)
 
+        self.progress = _Progress(self)
+        lay.addWidget(self.progress)
+
         # body: plain text or checklist
         self.stack = QStackedWidget()
         self.text_edit = QPlainTextEdit()
         self.text_edit.setObjectName("body")
         self.text_edit.setPlaceholderText("")      # a hint shows only while the mouse is over the note
         self.text_edit.setFrameShape(QFrame.NoFrame)
+        self.story_format: _StoryFormat | None = None
         self.stack.addWidget(self.text_edit)
 
         self.list_area = QScrollArea()
@@ -311,6 +415,7 @@ class NoteWindow(QWidget):
         foot = _DragArea(self)
         foot.setObjectName("footer")
         f = QHBoxLayout(foot)
+        self.foot_lay = f
         f.setContentsMargins(10, 0, 0, 0)
         f.setSpacing(4)
         self.reminder_chip = QToolButton()
@@ -320,7 +425,7 @@ class NoteWindow(QWidget):
         self.reminder_chip.setFocusPolicy(Qt.NoFocus)
         self.reminder_chip.setToolTip(_("Change the reminder"))
         self.reminder_chip.clicked.connect(lambda: self.ctl.open_reminder(self.note.id))
-        f.addWidget(self.reminder_chip)
+        f.addWidget(self.reminder_chip, 0, Qt.AlignLeft | Qt.AlignVCenter)
         self.labels_lbl = QLabel()
         self.labels_lbl.setTextFormat(Qt.PlainText)   # user data is never rich text
         self.labels_lbl.setObjectName("labels")
@@ -421,8 +526,9 @@ class NoteWindow(QWidget):
     # ------------------------------------------------------------ look and feel
     def apply_style(self):
         look = self.ctl.look
-        pal = theme.resolve(look, self.note.color)
+        pal = theme.resolve(look, self.shown_color())
         self.pal = pal
+        self.header.setFixedHeight(pal.header_h)
 
         m = pal.margin(SHADOW)
         if m != self.margin:
@@ -440,6 +546,12 @@ class NoteWindow(QWidget):
         else:
             self.content_lay.setContentsMargins(pal.stripe_width if pal.accent_style == "stripe" else 0, 0, 0, 0)
         self.header_lay.setContentsMargins(theme.text_left(pal), 2, 4, 2)
+        self.list_lay.setContentsMargins(*((18, 4, 14, 8) if pal.lamp else (8, 4, 8, 4)))
+        self.list_lay.setSpacing(4 if pal.lamp else 1)
+        self.foot_lay.setContentsMargins(*((16, 0, 0, 8 if self.note.reminder else 0) if pal.lamp else (10, 0, 0, 0)))
+        self._style_chip()
+        self._style_story()
+        self._update_progress()
 
         if pal.glow:   # Windows 7 style white glow behind the title on glass
             fx = QGraphicsDropShadowEffect(self.title_edit)
@@ -457,6 +569,34 @@ class NoteWindow(QWidget):
         self._backdrop_key = None
         self._apply_backdrop()
         self.update()
+
+    def shown_color(self) -> str:
+        """The colour the note is drawn in: its own, except a Bible story in Lamplight, which follows
+        the time of day as long as nobody gave that note another colour."""
+        pick = getattr(self.ctl, "story_color", None)
+        return (pick(self.note) if pick else None) or self.note.color
+
+    def _style_story(self):
+        """Lay out a Bible story as caption, story, closing thought and reference (Lamplight only)."""
+        pal, size = self.pal, self.ctl.look["font_size"]
+        style = None
+        if pal.lamp and not self.note.is_checklist and bible.is_calm(self.note.text):
+            warm = theme._a(theme._mix(pal.lamp, "#ffffff", 0.62), pal.opacity)
+            style = (size, pal.subtext, warm)
+        if self.story_format is None:
+            if style is None:
+                return
+            self.story_format = _StoryFormat(self.text_edit.document())
+        self.story_format.set_style(style)
+
+    def _update_progress(self):
+        items = [i for i in self.note.checklist if i.text.strip()] if self.note.is_checklist else []
+        lamp = self.pal is not None and self.pal.lamp is not None
+        done = sum(1 for i in items if i.checked)
+        self.progress.setVisible(bool(lamp and items))
+        self.progress.part = done / len(items) if items else 0.0
+        self.progress.update()
+        self.count_lbl.setText(_("{done} of {n}").format(done=done, n=len(items)) if lamp and items else "")
 
     def _apply_backdrop(self):
         if self.pal is None or not self.testAttribute(Qt.WA_WState_Created):
@@ -482,6 +622,7 @@ class NoteWindow(QWidget):
         roomy = self.card_rect().width() >= EXTRA_BUTTONS_MIN_W     # a narrow note keeps just + and ⋯
         self.color_btn.setVisible(show and roomy)
         self.remind_btn.setVisible(show and roomy)
+        self.count_lbl.setVisible(not show and bool(self.count_lbl.text()))
         self.grip.setVisible(show and not self.ctl.locked)
         hint = _("Click here to add text") if self._hover else ""
         if self.text_edit.placeholderText() != hint:
@@ -577,6 +718,8 @@ class NoteWindow(QWidget):
             return False
         t = ev.type()
         if t in (QEvent.Type.FocusIn, QEvent.Type.FocusOut):
+            if t == QEvent.Type.FocusOut:
+                self.title_edit.setCursorPosition(0)
             QTimer.singleShot(0, self._update_header_visibility)
             return False
         stamp = self.title_edit.isReadOnly()
@@ -625,6 +768,8 @@ class NoteWindow(QWidget):
         self._restoring = True
         try:
             self.title_edit.setText(n.title)
+            if not self.title_edit.hasFocus():
+                self.title_edit.setCursorPosition(0)      # a long title shows its beginning
             if self.text_edit.toPlainText() != n.text:
                 self.text_edit.setPlainText(n.text)
             self._rebuild_checklist()
@@ -683,12 +828,21 @@ class NoteWindow(QWidget):
         if r is None:
             self.reminder_chip.setVisible(False)
             return
-        text = ("✓ " if r.done else "⏰ ") + reminders.describe(r)
-        self.reminder_chip.setText(text.replace("&", "&&"))
+        self._style_chip()
         f = self.reminder_chip.font()
         f.setStrikeOut(r.done)
         self.reminder_chip.setFont(f)
         self.reminder_chip.setVisible(True)
+
+    def _style_chip(self):
+        r = self.note.reminder
+        if r is None:
+            return
+        lamp = self.pal is not None and self.pal.lamp is not None
+        text = reminders.describe(r).replace("&", "&&")
+        self.reminder_chip.setText(text if lamp else ("✓ " if r.done else "⏰ ") + text)
+        self.reminder_chip.setIcon(line_icon("tick" if r.done else "clock", self.pal.text) if lamp else QIcon())
+        self.reminder_chip.setToolButtonStyle(Qt.ToolButtonTextBesideIcon if lamp else Qt.ToolButtonIconOnly)
 
     def _rebuild_images(self):
         while self.images_lay.count():
@@ -734,7 +888,7 @@ class NoteWindow(QWidget):
         self.list_lay.addStretch(1)
 
     def _make_row(self, item: ChecklistItem) -> _ChecklistRow:
-        return _ChecklistRow(item, self._content_changed, self._row_enter, self._row_delete)
+        return _ChecklistRow(item, self._content_changed, self._row_enter, self._row_delete, self)
 
     def _rows(self) -> list[_ChecklistRow]:
         return [self.list_lay.itemAt(i).widget() for i in range(self.list_lay.count())
@@ -768,7 +922,10 @@ class NoteWindow(QWidget):
     def _on_text(self):
         if self._loading:
             return
-        self.note.text = self.text_edit.toPlainText()
+        text = self.text_edit.toPlainText()
+        if text == self.note.text:
+            return                      # only the layout changed (a story being styled)
+        self.note.text = text
         self._content_changed()
 
     def _content_changed(self):
@@ -776,6 +933,7 @@ class NoteWindow(QWidget):
             return
         if self.note.is_checklist and self.find_bar.is_open():
             self.find_bar._retimer.start()
+        self._update_progress()
         self.note.touch()
         self.changed.emit(self.note.id)
 
@@ -969,7 +1127,13 @@ class NoteWindow(QWidget):
         m.exec(self.color_btn.mapToGlobal(QPoint(0, self.color_btn.height())))
 
     def _refresh_header_buttons(self):
-        self.color_btn.setIcon(color_icon(self.note.color, 13))
+        lamp = self.pal is not None and self.pal.lamp is not None
+        self.color_btn.setIcon(color_icon(self.shown_color(), 13, lamp))
+        for b, kind, text in ((self.remind_btn, "clock", "⏰"), (self.add_btn, "plus", "+"),
+                              (self.menu_btn, "more", "⋯")):
+            b.setText("" if lamp else text)
+            b.setIcon(line_icon(kind, self.pal.text) if lamp else QIcon())
+            b.setIconSize(QSize(16, 16))
         self.remind_btn.setToolTip(_("Change reminder…") if self.note.reminder else _("Remind me…"))
 
     def set_color(self, key: str):
